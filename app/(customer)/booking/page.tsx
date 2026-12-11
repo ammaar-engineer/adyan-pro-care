@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { BookingWizard } from "./_components/booking-wizard";
 
@@ -5,7 +6,7 @@ export const metadata: Metadata = {
   title: "Booking",
 };
 
-export default async function BookingPage({
+async function BookingContent({
   searchParams,
 }: {
   searchParams: Promise<{ service?: string }>;
@@ -27,5 +28,17 @@ export default async function BookingPage({
       </div>
       <BookingWizard initialService={service} />
     </div>
+  );
+}
+
+export default function BookingPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ service?: string }>;
+}) {
+  return (
+    <Suspense fallback={null}>
+      <BookingContent searchParams={searchParams} />
+    </Suspense>
   );
 }

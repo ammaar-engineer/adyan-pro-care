@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { Badge } from "@/app/_components/badge";
 import { ButtonLink } from "@/app/_components/button";
@@ -26,7 +27,7 @@ const NEXT_STEPS = [
   },
 ];
 
-export default async function BookingConfirmationPage({
+async function ConfirmationContent({
   params,
 }: {
   params: Promise<{ reference: string }>;
@@ -167,5 +168,17 @@ export default async function BookingConfirmationPage({
         </div>
       </div>
     </ConfirmationAnimation>
+  );
+}
+
+export default function BookingConfirmationPage({
+  params,
+}: {
+  params: Promise<{ reference: string }>;
+}) {
+  return (
+    <Suspense fallback={null}>
+      <ConfirmationContent params={params} />
+    </Suspense>
   );
 }

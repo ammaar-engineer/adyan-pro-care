@@ -1,9 +1,10 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import { TrackingPanel } from "./_components/tracking-panel";
 
 export const metadata: Metadata = { title: "Tracking" };
 
-export default async function TrackingPage({
+async function TrackingContent({
   params,
 }: {
   params: Promise<{ token: string }>;
@@ -25,5 +26,17 @@ export default async function TrackingPage({
       </div>
       <TrackingPanel reference={token} />
     </div>
+  );
+}
+
+export default function TrackingPage({
+  params,
+}: {
+  params: Promise<{ token: string }>;
+}) {
+  return (
+    <Suspense fallback={null}>
+      <TrackingContent params={params} />
+    </Suspense>
   );
 }
