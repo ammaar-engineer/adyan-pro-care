@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wireframe Admin Dashboard — AdyanPro Care</title>
+<link rel="stylesheet" href="assets/admin-wireframe.css" />
+<style>
+  .cover{max-width:1440px;margin:auto;padding:40px 20px 64px}
+  .coverhead{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:22px}
+  .coverhead .eyebrow{font-size:10px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--soft)}
+  .coverhead h1{font-size:32px;letter-spacing:-.03em;margin:8px 0 8px}
+  .coverhead p{max-width:820px;color:var(--soft);font-size:13px;margin:0}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-size:11px;color:var(--soft)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .sw{width:13px;height:13px;border-radius:4px;border:1px solid var(--line-strong);display:inline-block}
+  .sw-accent{background:var(--accent);border-color:var(--accent)}.sw-dark{background:#292524;border-color:#292524}
+  .grp{margin:26px 0 12px;display:flex;align-items:baseline;gap:10px}
+  .grp h2{margin:0;font-size:14px;text-transform:uppercase;letter-spacing:.04em}
+  .grp .c{font:10px var(--mono);color:var(--muted)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:13px}
+  .icard{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:.12s}
+  .icard:hover{transform:translateY(-2px);box-shadow:0 7px 20px #1c19170c}
+  .ithumb{height:120px;background:#f5f5f4;border-bottom:1px solid var(--line);padding:10px;display:grid;gap:5px;align-content:start}
+  .ibody{padding:12px 14px 14px}.ibody h3{font-size:13px;margin:0 0 3px}.ibody .r{font:10px var(--mono);color:var(--accent)}.ibody p{font-size:11px;color:var(--soft);margin:7px 0 0}
+  .ibody .tpl{display:inline-block;margin-top:8px;font-size:9px;border:1px solid var(--line);border-radius:99px;padding:2px 8px;color:var(--soft)}
+  .map{border:1px solid var(--line);background:#fff;border-radius:10px;padding:18px;margin-top:12px;font:10px var(--mono);color:var(--soft);white-space:pre;overflow:auto;line-height:1.55}
+</style>
+</head>
+<body>
+<main class="cover">
+  <header class="coverhead">
+    <div class="eyebrow">AdyanPro Care · Design Deliverable</div>
+    <h1>Wireframe Admin Dashboard</h1>
+    <p>Wireframe low-fidelity untuk seluruh rute <strong>Admin Dashboard</strong> di <code>prd/MVP.md</code>. Semua halaman memakai
+       <strong>shell admin yang sama</strong> (sidebar + topbar + breadcrumb + panel “record terkait”) agar relasi antar-halaman terlihat jelas.
+       Fokus struktur &amp; alur, bukan visual final.</p>
+    <div class="legend">
+      <span><i class="sw sw-accent"></i> Aksi utama / modul aktif</span>
+      <span><i class="sw sw-dark"></i> Sidebar &amp; topbar</span>
+      <span><b class="marker" style="margin:0">1</b> Penanda anotasi</span>
+    </div>
+  </header>
+
+  <div class="grp"><h2>Halaman Admin</h2><span class="c">13 rute</span></div>
+  <div class="cards">
+
+    <a class="icard" href="admin-overview.html">
+      <div class="ithumb">
+        <div class="grid g4" style="gap:5px">
+          <div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:60%;margin-top:6px"></div></div>
+          <div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:60%;margin-top:6px"></div></div>
+          <div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:60%;margin-top:6px"></div></div>
+          <div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:60%;margin-top:6px"></div></div>
+        </div>
+        <div class="line w90" style="margin-top:4px"></div>
+      </div>
+      <div class="ibody"><h3>Overview</h3><div class="r">/admin</div><p>KPI, tren, antrean “perlu perhatian”, aktivitas.</p><span class="tpl">Template: Dashboard</span></div>
+    </a>
+
+    <a class="icard" href="admin-bookings.html">
+      <div class="ithumb">
+        <div class="toolbar" style="margin:0 0 5px"><div class="input" style="height:18px;flex:1"></div><div class="select" style="height:18px;width:46px"></div></div>
+        <div class="tablewrap"><table class="table"><tr><td style="width:22%"><div class="line"></div></td><td><div class="line w60"></div></td><td><div class="line w40"></div></td></tr><tr><td><div class="line"></div></td><td><div class="line w60"></div></td><td><div class="line w40"></div></td></tr><tr><td><div class="line"></div></td><td><div class="line w60"></div></td><td><div class="line w40"></div></td></tr></table></div>
+      </div>
+      <div class="ibody"><h3>Bookings</h3><div class="r">/admin/bookings</div><p>Daftar &amp; detail booking, konversi ke survey/WO.</p><span class="tpl">Template: List → Detail</span></div>
+    </a>
+
+    <a class="icard" href="admin-surveys.html">
+      <div class="ithumb">
+        <div class="grid g2" style="gap:5px">
+          <div class="card" style="padding:6px"><div class="line w60"></div><div class="line" style="margin-top:6px"></div><div class="line w40" style="margin-top:5px"></div></div>
+          <div class="card" style="padding:6px"><div class="line w60"></div><div class="line" style="margin-top:6px"></div><div class="line w40" style="margin-top:5px"></div></div>
+        </div>
+      </div>
+      <div class="ibody"><h3>Surveys</h3><div class="r">/admin/surveys</div><p>Survey &amp; quotation, kirim penawaran, jadikan WO.</p><span class="tpl">Template: List → Detail</span></div>
+    </a>
+
+    <a class="icard" href="admin-work-orders.html">
+      <div class="ithumb">
+        <div class="card" style="padding:7px;margin-bottom:5px"><div class="spread" style="display:flex;justify-content:space-between"><div class="line w40"></div><span class="badge teal">WIP</span></div></div>
+        <div class="card" style="padding:7px"><div class="line w60"></div><div class="line w40" style="margin-top:5px"></div></div>
+      </div>
+      <div class="ibody"><h3>Work Orders</h3><div class="r">/admin/work-orders</div><p>Work order, assignment teknisi, progres, material.</p><span class="tpl">Template: List → Detail</span></div>
+    </a>
+
+    <a class="icard" href="admin-customers.html">
+      <div class="ithumb">
+        <div class="split" style="grid-template-columns:1fr 1fr;gap:5px">
+          <div class="card" style="padding:6px"><div class="line w60"></div><div class="line" style="margin-top:5px"></div><div class="line" style="margin-top:5px"></div></div>
+          <div class="card" style="padding:6px"><div class="line w40"></div><div class="line w75" style="margin-top:5px"></div><div class="line w60" style="margin-top:5px"></div></div>
+        </div>
+      </div>
+      <div class="ibody"><h3>Customers (CRM)</h3><div class="r">/admin/customers</div><p>Hub pelanggan: kendaraan, riwayat booking/invoice.</p><span class="tpl">Template: List → Detail</span></div>
+    </a>
+
+    <a class="icard" href="admin-catalog.html">
+      <div class="ithumb">
+        <div class="tabs" style="margin:0 0 5px"><div class="tab active">Layanan</div><div class="tab">Paket</div><div class="tab">Harga</div></div>
+        <div class="line w60"></div><div class="line w75" style="margin-top:5px"></div><div class="line w40" style="margin-top:5px"></div>
+      </div>
+      <div class="ibody"><h3>Catalog</h3><div class="r">/admin/catalog</div><p>Layanan, paket, harga; dipakai booking &amp; invoice.</p><span class="tpl">Template: List + Form</span></div>
+    </a>
+
+    <a class="icard" href="admin-inventory.html">
+      <div class="ithumb">
+        <div class="grid g3" style="gap:5px;margin-bottom:5px">
+          <div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:50%;margin-top:5px"></div></div>
+          <div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:50%;margin-top:5px"></div></div>
+          <div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:50%;margin-top:5px"></div></div>
+        </div>
+        <div class="line w90"></div>
+      </div>
+      <div class="ibody"><h3>Inventory</h3><div class="r">/admin/inventory</div><p>Material &amp; stock ledger, stok rendah, pemakaian WO.</p><span class="tpl">Template: List → Detail</span></div>
+    </a>
+
+    <a class="icard" href="admin-sales.html">
+      <div class="ithumb">
+        <div class="tablewrap"><table class="table"><tr><td><div class="line w60"></div></td><td><div class="line w40"></div></td><td><span class="badge teal">Lunas</span></td></tr><tr><td><div class="line w60"></div></td><td><div class="line w40"></div></td><td><span class="badge warn">Tempo</span></td></tr><tr><td><div class="line w60"></div></td><td><div class="line w40"></div></td><td><span class="badge red">Lewat</span></td></tr></table></div>
+      </div>
+      <div class="ibody"><h3>Sales</h3><div class="r">/admin/sales</div><p>Invoice &amp; pembayaran; status bayar, ke Finance.</p><span class="tpl">Template: List → Detail</span></div>
+    </a>
+
+    <a class="icard" href="admin-finance.html">
+      <div class="ithumb">
+        <div class="tabs" style="margin:0 0 5px"><div class="tab active">Akun</div><div class="tab">Kas</div><div class="tab">Pengeluaran</div></div>
+        <div class="grid g2" style="gap:5px"><div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:60%;margin-top:5px"></div></div><div class="card" style="padding:6px"><div class="line w40"></div><div class="line t" style="width:60%;margin-top:5px"></div></div></div>
+      </div>
+      <div class="ibody"><h3>Finance</h3><div class="r">/admin/finance</div><p>Akun, transaksi kas, pengeluaran; ringkas ke Reports.</p><span class="tpl">Template: List + Form</span></div>
+    </a>
+
+    <a class="icard" href="admin-hr.html">
+      <div class="ithumb">
+        <div class="tabs" style="margin:0 0 5px"><div class="tab active">Karyawan</div><div class="tab">Absensi</div><div class="tab">Payroll</div><div class="tab">Komisi</div></div>
+        <div class="line w75"></div><div class="line w60" style="margin-top:5px"></div><div class="line w40" style="margin-top:5px"></div>
+      </div>
+      <div class="ibody"><h3>HR</h3><div class="r">/admin/hr</div><p>Karyawan, absensi, payroll, komisi; assign ke WO.</p><span class="tpl">Template: List → Detail</span></div>
+    </a>
+
+    <a class="icard" href="admin-warranty.html">
+      <div class="ithumb">
+        <div class="card" style="padding:7px;margin-bottom:5px"><div style="display:flex;justify-content:space-between"><div class="line w40"></div><span class="badge teal">Aktif</span></div></div>
+        <div class="card" style="padding:7px"><div style="display:flex;justify-content:space-between"><div class="line w40"></div><span class="badge">Klaim</span></div></div>
+      </div>
+      <div class="ibody"><h3>Warranty</h3><div class="r">/admin/warranty</div><p>Warranty &amp; klaim; buat WO klaim dari sini.</p><span class="tpl">Template: List → Detail</span></div>
+    </a>
+
+    <a class="icard" href="admin-reports.html">
+      <div class="ithumb">
+        <div class="toolbar" style="margin:0 0 5px"><div class="select" style="height:16px;width:52px"></div><div class="select" style="height:16px;width:52px"></div><div class="btn sm">Ekspor</div></div>
+        <div class="bargraph" style="height:52px;padding:4px 6px 0;gap:4px"><div class="bar" style="height:40%"></div><div class="bar" style="height:70%"></div><div class="bar active" style="height:90%"></div><div class="bar" style="height:55%"></div><div class="bar" style="height:80%"></div></div>
+      </div>
+      <div class="ibody"><h3>Reports</h3><div class="r">/admin/reports</div><p>Filter periode, ringkasan, ekspor; agregasi modul.</p><span class="tpl">Template: Dashboard</span></div>
+    </a>
+
+    <a class="icard" href="admin-settings.html">
+      <div class="ithumb">
+        <div class="grid g2" style="gap:5px"><div class="card" style="padding:6px"><div class="line w60"></div><div class="line" style="margin-top:5px"></div><div class="line" style="margin-top:5px"></div></div><div class="card" style="padding:6px"><div class="line w40"></div><div class="line w75" style="margin-top:5px"></div><div class="line w75" style="margin-top:5px"></div></div></div>
+      </div>
+      <div class="ibody"><h3>Settings</h3><div class="r">/admin/settings</div><p>Pengaturan &amp; role/permission matrix.</p><span class="tpl">Template: Config</span></div>
+    </a>
+
+  </div>
+
+  <div class="grp"><h2>Peta relasi antar-halaman</h2></div>
+  <div class="map">Customer ──&lt; Vehicle
+   │
+   └──&lt; Booking ──&gt; Survey ──&gt; Quotation ──&gt; Work Order ──&gt; Invoice ──&gt; Payment ──&gt; Warranty
+                                              │  │             │
+                                              │  └─&gt; Inventory (material terpakai)
+                                              │                    │
+                                              └─&gt; HR (teknisi / assignment / komisi)
+                                                                   │
+Sales ──&gt; Finance &lt;── Inventory (pembelian)                       │
+Reports &lt;── (Bookings, Sales, Finance, Inventory, HR) ─────────────┘
+Settings (role/permission) ──mengatur akses──&gt; semua modul</div>
+
+  <div class="annotation" style="margin-top:22px">
+    <h3>Prinsip konsistensi lintas halaman</h3>
+    <ol>
+      <li><span class="n">•</span><span><b>Satu shell</b>: sidebar + topbar + breadcrumb + panel “record terkait” di semua halaman.</span></li>
+      <li><span class="n">•</span><span><b>Empat template</b>: Dashboard, List→Detail, List+Form, Config — dipakai ulang di semua modul.</span></li>
+      <li><span class="n">•</span><span><b>Badge status &amp; entity chip</b> konsisten; klik entitas = lompat ke record terkait.</span></li>
+      <li><span class="n">•</span><span><b>State wajib</b>: loading, empty, error, 403/permission di tiap halaman data.</span></li>
+      <li><span class="n">•</span><span><b>Angka uang &amp; status dari server</b>; permission map hanya menyembunyikan, backend tetap otoritatif.</span></li>
+    </ol>
+  </div>
+</main>
+</body>
+</html>

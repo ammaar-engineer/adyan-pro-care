@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Catalog — Wireframe</title>
+<link rel="stylesheet" href="assets/admin-wireframe.css" />
+</head>
+<body>
+<div class="shell">
+  <header class="dochead">
+    <div><div class="eyebrow">Admin Dashboard · Wireframe</div><h1>Catalog <span class="marker">1</span></h1></div>
+    <div class="route">GET /admin/catalog</div>
+  </header>
+  <div class="meta">
+    <span class="chip">Template: List + Form</span>
+    <span class="chip">Relasi: dirujuk Booking / Quotation / WO / Invoice</span>
+    <span class="chip">Wajib autentikasi</span>
+  </div>
+
+  <div class="browser">
+    <div class="browserbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">admin.adyanprocare.com/admin/catalog</span></div>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand"><span class="brandmark">A</span> AdyanPro Admin</div>
+        <div class="navgroup"><div class="navlabel">Operasional</div>
+          <div class="navitem"><span class="navicon"></span> Overview</div>
+          <div class="navitem"><span class="navicon"></span> Bookings</div>
+          <div class="navitem"><span class="navicon"></span> Surveys</div>
+          <div class="navitem"><span class="navicon"></span> Work Orders</div>
+        </div>
+        <div class="navgroup"><div class="navlabel">Pelanggan &amp; Aset</div>
+          <div class="navitem"><span class="navicon"></span> Customers</div>
+          <div class="navitem active"><span class="navicon"></span> Catalog</div>
+          <div class="navitem"><span class="navicon"></span> Inventory</div>
+        </div>
+        <div class="sidebarfoot">Role: Admin · v1.0</div>
+      </aside>
+
+      <div class="main">
+        <div class="topbar">
+          <div class="search">🔍 Cari layanan / paket…</div>
+          <div class="topright"><span class="role">Role: Admin</span><span>🔔</span><div class="avatar">BS</div></div>
+        </div>
+        <div class="content">
+          <div class="crumb">Admin / Catalog</div>
+          <div class="pagehead">
+            <div><h2>Katalog <span class="marker">2</span></h2><div class="subtitle">Layanan, paket, dan harga.</div></div>
+            <div class="actions"><div class="btn">Ekspor</div><div class="btn primary">+ Item Baru</div></div>
+          </div>
+
+          <div class="tabs"><div class="tab active">Layanan</div><div class="tab">Paket</div><div class="tab">Harga</div></div>
+
+          <div class="split">
+            <div>
+              <div class="toolbar"><div class="input searchinput">🔍 Cari layanan</div><div class="select">Kategori ▾</div><div class="select">Status ▾</div></div>
+              <div class="tablewrap">
+                <table class="table">
+                  <thead><tr><th>Layanan</th><th>Kategori</th><th>Harga</th><th>Dipakai</th><th>Status</th><th></th></tr></thead>
+                  <tbody>
+                    <tr><td class="link">Ganti Oli Mesin</td><td>Perawatan rutin</td><td>Rp —</td><td>128 trx</td><td><span class="badge teal">Aktif</span></td><td class="link">Edit</td></tr>
+                    <tr><td class="link">Servis Berkala</td><td>Perawatan rutin</td><td>Rp —</td><td>96 trx</td><td><span class="badge teal">Aktif</span></td><td class="link">Edit</td></tr>
+                    <tr><td class="link">Perbaikan AC</td><td>Perbaikan</td><td>Rp —</td><td>42 trx</td><td><span class="badge teal">Aktif</span></td><td class="link">Edit</td></tr>
+                    <tr><td class="link">Paket Hemat A</td><td>Paket</td><td>Rp —</td><td>31 trx</td><td><span class="badge">Draft</span></td><td class="link">Edit</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="footerhint">Kolom “Dipakai” menunjukkan item ini dirujuk oleh booking/quotation/WO/invoice.</div>
+            </div>
+
+            <!-- Form tambah/edit -->
+            <div class="card">
+              <div class="cardtitle">Form Item <span class="marker">3</span></div>
+              <div class="lines" style="gap:10px">
+                <div><div class="line w40"></div><div class="input" style="margin-top:6px">Nama layanan</div></div>
+                <div><div class="line w40"></div><div class="select" style="margin-top:6px">Kategori ▾</div></div>
+                <div class="grid g2" style="gap:8px">
+                  <div><div class="line w40"></div><div class="input" style="margin-top:6px">Harga</div></div>
+                  <div><div class="line w40"></div><div class="input" style="margin-top:6px">Durasi</div></div>
+                </div>
+                <div><div class="line w40"></div><div class="select" style="margin-top:6px">Status ▾</div></div>
+                <div class="callout">Perubahan harga memengaruhi quotation/invoice baru; kontrak lama tidak diubah. Versi kontrak wajib.</div>
+              </div>
+              <div class="actions" style="margin-top:12px"><div class="btn sm">Batal</div><div class="btn sm primary">Simpan</div></div>
+            </div>
+          </div>
+
+          <div class="relationmap" style="margin-top:12px">
+            <span class="node current">Catalog item</span><span class="arr">dipakai oleh →</span><span class="node">Booking</span><span class="arr">·</span><span class="node">Quotation</span><span class="arr">·</span><span class="node">Work Order</span><span class="arr">·</span><span class="node">Invoice</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="annotation">
+    <h3>Anotasi</h3>
+    <ol>
+      <li><span class="n">1</span><span><b>List + Form</b>: tabel item di kiri, form tambah/edit di kanan (drawer di layar kecil).</span></li>
+      <li><span class="n">2</span><span><b>Tab</b>: Layanan / Paket / Harga memisahkan jenis item.</span></li>
+      <li><span class="n">3</span><span><b>Form</b> dengan validasi (Zod) &amp; pending state; perubahan harga tidak retroaktif.</span></li>
+      <li><span class="n">•</span><span><b>Relasi</b>: item katalog dirujuk lintas modul; kolom “Dipakai” membantu mencegah perubahan berisiko.</span></li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

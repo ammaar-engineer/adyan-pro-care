@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akun Pelanggan — Wireframe Customer</title>
+<link rel="stylesheet" href="assets/wireframe.css" />
+</head>
+<body>
+<div class="wf-shell">
+
+  <header class="wf-doc-head">
+    <div>
+      <div class="eyebrow">Customer Webstore · Wireframe</div>
+      <h1>Akun Pelanggan <span class="marker">1</span></h1>
+    </div>
+    <div class="route">/account/*</div>
+  </header>
+
+  <div class="wf-meta">
+    <span class="wf-chip">Tujuan: kelola profil, kendaraan, transaksi</span>
+    <span class="wf-chip">Wajib autentikasi</span>
+    <span class="wf-chip">Sub-nav: Profil · Kendaraan · Booking · Invoice · Warranty</span>
+  </div>
+
+  <div class="wf-browser">
+    <div class="wf-browser-bar">
+      <span class="wf-dot"></span><span class="wf-dot"></span><span class="wf-dot"></span>
+      <span class="wf-url">adyanprocare.com/account/bookings</span>
+    </div>
+
+    <div class="wf-page">
+      <div class="wf-header">
+        <div class="wf-logo"><span class="mark">A</span> AdyanPro Care</div>
+        <nav class="wf-nav">
+          <span>Beranda</span><span>Layanan</span><span>Booking</span><span>Tracking</span>
+        </nav>
+        <div class="wf-header-actions">
+          <div class="wf-btn wf-btn--sm">🔔</div>
+          <div class="wf-btn wf-btn--sm">Budi S. ▾</div>
+        </div>
+      </div>
+
+      <div class="wf-account">
+        <!-- Sidenav akun -->
+        <aside class="wf-sidenav">
+          <div class="item active"><span class="ico"></span> Profil</div>
+          <div class="item"><span class="ico"></span> Kendaraan</div>
+          <div class="item"><span class="ico"></span> Booking</div>
+          <div class="item"><span class="ico"></span> Invoice</div>
+          <div class="item"><span class="ico"></span> Warranty</div>
+          <div class="divider"></div>
+          <div class="item"><span class="ico"></span> Keluar</div>
+        </aside>
+
+        <!-- Konten -->
+        <section style="min-width:0">
+          <!-- Header konten + tabs (mobile fallback) -->
+          <div class="spread" style="margin-bottom:16px">
+            <div>
+              <span class="wf-eyebrow">Akun</span>
+              <h2 style="margin:4px 0 0;font-size:20px;letter-spacing:-.02em">Booking Saya</h2>
+            </div>
+            <div class="wf-btn wf-btn--primary wf-btn--sm">Booking Baru</div>
+          </div>
+
+          <!-- Ringkasan kartu -->
+          <div class="wf-grid wf-grid-3" style="margin-bottom:18px">
+            <div class="wf-card"><div class="muted" style="font-size:11px">Booking aktif</div><div style="font-size:22px;font-weight:800">1</div></div>
+            <div class="wf-card"><div class="muted" style="font-size:11px">Selesai</div><div style="font-size:22px;font-weight:800">6</div></div>
+            <div class="wf-card"><div class="muted" style="font-size:11px">Invoice belum dibayar</div><div style="font-size:22px;font-weight:800">0</div></div>
+          </div>
+
+          <!-- Daftar booking -->
+          <div class="wf-card" style="padding:0;overflow:hidden">
+            <div class="wf-container--tight" style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)">
+              <div class="wf-tabs" style="margin:0;border:0">
+                <div class="wf-tab active">Semua</div>
+                <div class="wf-tab">Aktif</div>
+                <div class="wf-tab">Selesai</div>
+                <div class="wf-tab">Dibatalkan</div>
+              </div>
+            </div>
+
+            <table class="wf-table">
+              <thead>
+                <tr>
+                  <th>Referensi</th><th>Layanan</th><th>Kendaraan</th><th>Jadwal</th><th>Status</th><th></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="font-family:var(--mono)">BK-2F9A</td>
+                  <td>Ganti Oli Mesin</td>
+                  <td>Avanza · B 1234 XYZ</td>
+                  <td>13 Des · 10:00</td>
+                  <td><span class="wf-badge wf-badge--accent">Dikerjakan</span></td>
+                  <td><span style="color:var(--accent);font-weight:600">Lacak</span></td>
+                </tr>
+                <tr>
+                  <td style="font-family:var(--mono)">BK-1A2B</td>
+                  <td>Servis Berkala</td>
+                  <td>Avanza · B 1234 XYZ</td>
+                  <td>02 Nov · 09:00</td>
+                  <td><span class="wf-badge">Selesai</span></td>
+                  <td><span style="color:var(--accent);font-weight:600">Detail</span></td>
+                </tr>
+                <tr>
+                  <td style="font-family:var(--mono)">BK-9Z8Y</td>
+                  <td>Ganti Oli Mesin</td>
+                  <td>Avanza · B 1234 XYZ</td>
+                  <td>14 Agu · 14:00</td>
+                  <td><span class="wf-badge">Selesai</span></td>
+                  <td><span style="color:var(--accent);font-weight:600">Detail</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Contoh panel lain: invoice -->
+          <div class="wf-grid wf-grid-2 mt-20">
+            <div class="wf-card">
+              <div class="spread mb-0"><h3 style="font-size:13px;margin:0">Invoice terbaru <span class="marker">2</span></h3><span class="link" style="color:var(--accent);font-size:12px;font-weight:600">Semua</span></div>
+              <div class="divider"></div>
+              <div class="stack-sm">
+                <div class="spread"><span class="soft" style="font-size:12px">INV-2201</span><span class="wf-badge wf-badge--accent">Lunas</span></div>
+                <div class="spread"><span class="soft" style="font-size:12px">INV-2198</span><span class="wf-badge">Lunas</span></div>
+              </div>
+            </div>
+            <div class="wf-card">
+              <div class="spread mb-0"><h3 style="font-size:13px;margin:0">Warranty aktif</h3><span class="link" style="color:var(--accent);font-size:12px;font-weight:600">Semua</span></div>
+              <div class="divider"></div>
+              <div class="stack-sm">
+                <div class="spread"><span class="soft" style="font-size:12px">Ganti Oli · 30 hari</span><span class="wf-badge wf-badge--accent">Aktif</span></div>
+                <div class="spread"><span class="soft" style="font-size:12px">Servis Berkala</span><span class="wf-badge">Berakhir</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile account -->
+  <div class="wf-row" style="gap:24px;align-items:flex-start">
+    <div class="wf-mobile">
+      <div class="wf-mobile-bar">adyanprocare.com/account</div>
+      <div class="wf-header" style="padding-top:10px;padding-bottom:10px">
+        <div class="wf-logo"><span class="mark">A</span> Akun</div>
+        <div class="wf-header-actions"><div class="wf-btn wf-btn--sm">Budi ▾</div></div>
+      </div>
+      <div class="wf-container" style="padding-top:12px">
+        <!-- tabs horizontal menggantikan sidenav -->
+        <div class="wf-tabs" style="margin-bottom:12px;overflow:auto">
+          <div class="wf-tab active">Booking</div>
+          <div class="wf-tab">Invoice</div>
+          <div class="wf-tab">Kendaraan</div>
+          <div class="wf-tab">Warranty</div>
+        </div>
+        <div class="wf-card" style="padding:12px;margin-bottom:10px">
+          <div class="spread"><span style="font-family:var(--mono);font-size:11px">BK-2F9A</span><span class="wf-badge wf-badge--accent">Dikerjakan</span></div>
+          <div class="wf-line w-75 mt-12"></div>
+          <div class="wf-line w-40 mt-8"></div>
+        </div>
+        <div class="wf-card" style="padding:12px">
+          <div class="spread"><span style="font-family:var(--mono);font-size:11px">BK-1A2B</span><span class="wf-badge">Selesai</span></div>
+          <div class="wf-line w-75 mt-12"></div>
+          <div class="wf-line w-40 mt-8"></div>
+        </div>
+      </div>
+    </div>
+    <div style="flex:1;min-width:240px">
+      <div class="wf-notes">
+        <h4>Perilaku mobile</h4>
+        <ol>
+          <li><span class="n">•</span><span>Sidebar akun menjadi tab horizontal di atas konten.</span></li>
+          <li><span class="n">•</span><span>Tabel booking berubah menjadi kartu ringkas per item.</span></li>
+          <li><span class="n">•</span><span>Semua sub-halaman tetap memerlukan autentikasi.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="wf-notes" style="margin-top:22px">
+    <h4>Anotasi</h4>
+    <ol>
+      <li><span class="n">1</span><span><b>Layout akun</b>: satu shell dengan sub-navigasi (Profil, Kendaraan, Booking, Invoice, Warranty) dan area konten aktif. Contoh menampilkan “Booking”.</span></li>
+      <li><span class="n">2</span><span><b>Ringkasan sekilas</b> di atas memudahkan orientasi; panel invoice/warranty menjadi pintu ke sub-halaman terkait.</span></li>
+      <li><span class="n">•</span><span><b>Otorisasi</b>: setiap sub-rute <code>/account/*</code> divalidasi server; frontend hanya menyembunyikan, bukan menggantikan kontrol akses.</span></li>
+      <li><span class="n">•</span><span><b>State</b>: loading skeleton, empty (“belum ada booking”), error, dan unauthorized harus ditangani.</span></li>
+    </ol>
+  </div>
+
+</div>
+</body>
+</html>

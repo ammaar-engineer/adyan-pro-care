@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Reports — Wireframe</title>
+<link rel="stylesheet" href="assets/admin-wireframe.css" />
+</head>
+<body>
+<div class="shell">
+  <header class="dochead">
+    <div><div class="eyebrow">Admin Dashboard · Wireframe</div><h1>Reports <span class="marker">1</span></h1></div>
+    <div class="route">GET /admin/reports</div>
+  </header>
+  <div class="meta">
+    <span class="chip">Template: Dashboard</span>
+    <span class="chip">Agregasi: Bookings · Sales · Finance · Inventory · HR</span>
+    <span class="chip">Wajib autentikasi</span>
+  </div>
+
+  <div class="browser">
+    <div class="browserbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">admin.adyanprocare.com/admin/reports</span></div>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand"><span class="brandmark">A</span> AdyanPro Admin</div>
+        <div class="navgroup"><div class="navlabel">Keuangan</div>
+          <div class="navitem"><span class="navicon"></span> Sales</div>
+          <div class="navitem"><span class="navicon"></span> Finance</div>
+        </div>
+        <div class="navgroup"><div class="navlabel">Insight</div><div class="navitem active"><span class="navicon"></span> Reports</div></div>
+        <div class="sidebarfoot">Role: Admin · v1.0</div>
+      </aside>
+
+      <div class="main">
+        <div class="topbar">
+          <div class="search">🔍 Cari laporan…</div>
+          <div class="topright"><span class="role">Role: Admin</span><span>🔔</span><div class="avatar">BS</div></div>
+        </div>
+        <div class="content">
+          <div class="crumb">Admin / Reports</div>
+          <div class="pagehead">
+            <div><h2>Laporan <span class="marker">2</span></h2><div class="subtitle">Filter periode dan jenis laporan.</div></div>
+            <div class="actions"><div class="select">Des 2026 ▾</div><div class="select">Semua jenis ▾</div><div class="btn primary">Ekspor</div></div>
+          </div>
+
+          <div class="grid g4" style="margin-bottom:14px">
+            <div class="card kpi"><div><div class="kpilabel">Total booking</div><div class="kpivalue">128</div><div class="kpihint">Bookings</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Pendapatan</div><div class="kpivalue">Rp —</div><div class="kpihint">Sales</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Pengeluaran</div><div class="kpivalue">Rp —</div><div class="kpihint">Finance</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Utilisasi teknisi</div><div class="kpivalue">76%</div><div class="kpihint">HR</div></div><div class="kpiicon"></div></div>
+          </div>
+
+          <div class="split">
+            <div class="card">
+              <div class="sectionhead"><h3>Tren pendapatan vs pengeluaran <span class="marker">3</span></h3><span class="badge">6 bulan</span></div>
+              <div class="bargraph" style="height:150px">
+                <div class="bar" style="height:40%"></div><div class="bar" style="height:62%"></div>
+                <div class="bar" style="height:55%"></div><div class="bar" style="height:80%"></div>
+                <div class="bar" style="height:68%"></div><div class="bar active" style="height:95%"></div>
+              </div>
+              <div class="barlabels"><span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span></div>
+              <div class="footerhint">Definisi metrik (revenue recognition, dsb.) belum disahkan—grafik ilustratif.</div>
+            </div>
+
+            <div class="card">
+              <div class="cardtitle">Sumber data &amp; tautan <span class="marker">4</span></div>
+              <div class="recordlinks">
+                <a class="record" href="admin-bookings.html"><div><b>Bookings</b><small>volume &amp; konversi</small></div><span class="arrow">→</span></a>
+                <a class="record" href="admin-sales.html"><div><b>Sales</b><small>pendapatan &amp; pembayaran</small></div><span class="arrow">→</span></a>
+                <a class="record" href="admin-finance.html"><div><b>Finance</b><small>kas &amp; pengeluaran</small></div><span class="arrow">→</span></a>
+                <a class="record" href="admin-inventory.html"><div><b>Inventory</b><small>pemakaian &amp; nilai stok</small></div><span class="arrow">→</span></a>
+                <a class="record" href="admin-hr.html"><div><b>HR</b><small>produktivitas &amp; komisi</small></div><span class="arrow">→</span></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card section">
+            <div class="sectionhead"><h3>Tabel ringkasan</h3><span class="badge">per modul</span></div>
+            <div class="tablewrap">
+              <table class="table">
+                <thead><tr><th>Modul</th><th>Metrik</th><th>Nilai</th><th>Periode</th><th></th></tr></thead>
+                <tbody>
+                  <tr><td class="strong">Bookings</td><td>Total booking</td><td>128</td><td>Des 2026</td><td class="link">Detail →</td></tr>
+                  <tr><td class="strong">Sales</td><td>Pendapatan</td><td>Rp —</td><td>Des 2026</td><td class="link">Detail →</td></tr>
+                  <tr><td class="strong">Finance</td><td>Pengeluaran</td><td>Rp —</td><td>Des 2026</td><td class="link">Detail →</td></tr>
+                  <tr><td class="strong">HR</td><td>Utilisasi teknisi</td><td>76%</td><td>Des 2026</td><td class="link">Detail →</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="annotation">
+    <h3>Anotasi</h3>
+    <ol>
+      <li><span class="n">1</span><span><b>Template Dashboard</b>: filter periode → KPI → grafik tren → tabel ringkasan.</span></li>
+      <li><span class="n">2</span><span><b>Filter periode &amp; jenis</b> di header; ekspor tersedia.</span></li>
+      <li><span class="n">3</span><span><b>Grafik</b> agregasi lintas modul; definisi metrik masih keputusan terbuka.</span></li>
+      <li><span class="n">4</span><span><b>Setiap metrik menaut ke modul sumber</b> (“Detail →”), menjaga relasi ke data asli.</span></li>
+      <li><span class="n">•</span><span><b>State</b>: periode tanpa data → empty state; error dengan retry.</span></li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

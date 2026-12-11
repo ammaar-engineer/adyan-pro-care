@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wizard Booking — Wireframe Customer</title>
+<link rel="stylesheet" href="assets/wireframe.css" />
+</head>
+<body>
+<div class="wf-shell">
+
+  <header class="wf-doc-head">
+    <div>
+      <div class="eyebrow">Customer Webstore · Wireframe</div>
+      <h1>Wizard Booking (Guest) <span class="marker">1</span></h1>
+    </div>
+    <div class="route">GET /booking</div>
+  </header>
+
+  <div class="wf-meta">
+    <span class="wf-chip">Tujuan: selesaikan booking tanpa akun</span>
+    <span class="wf-chip">Stepper · 1 langkah per layar</span>
+    <span class="wf-chip">Ringkasan persisten</span>
+  </div>
+
+  <div class="wf-browser">
+    <div class="wf-browser-bar">
+      <span class="wf-dot"></span><span class="wf-dot"></span><span class="wf-dot"></span>
+      <span class="wf-url">adyanprocare.com/booking</span>
+    </div>
+
+    <div class="wf-page">
+      <div class="wf-header">
+        <div class="wf-logo"><span class="mark">A</span> AdyanPro Care</div>
+        <div class="wf-header-actions">
+          <span class="soft" style="font-size:12px">Butuh bantuan? <b style="color:var(--accent)">Hubungi kami</b></span>
+        </div>
+      </div>
+
+      <div class="wf-container">
+        <!-- Stepper -->
+        <div class="wf-stepper" style="margin-bottom:22px">
+          <div class="wf-step done"><span class="num">✓</span> Layanan</div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step done"><span class="num">✓</span> Kendaraan</div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step current"><span class="num">3</span> Jadwal</div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step"><span class="num">4</span> Kontak</div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step"><span class="num">5</span> Konfirmasi</div>
+        </div>
+
+        <div class="wf-row" style="align-items:flex-start;flex-wrap:nowrap;gap:26px">
+          <!-- Form area -->
+          <div style="flex:1.5;min-width:0" class="stack">
+            <div class="wf-card">
+              <div class="spread" style="margin-bottom:6px">
+                <h3 style="margin:0;font-size:15px">Pilih jadwal kedatangan</h3>
+                <span class="wf-badge wf-badge--accent">Langkah 3 dari 5</span>
+              </div>
+              <p class="soft" style="font-size:12px;margin:0 0 16px">Slot yang tampil adalah ketersediaan nyata dari server.</p>
+
+              <div class="wf-field">
+                <label>Tanggal</label>
+                <div class="wf-select">Pilih tanggal…</div>
+              </div>
+
+              <div class="wf-field">
+                <label>Slot waktu tersedia</label>
+                <div class="wf-grid wf-grid-4" style="gap:8px">
+                  <div class="wf-btn wf-btn--sm">09:00</div>
+                  <div class="wf-btn wf-btn--sm wf-btn--primary">10:00</div>
+                  <div class="wf-btn wf-btn--sm">11:00</div>
+                  <div class="wf-btn wf-btn--sm">13:00</div>
+                  <div class="wf-btn wf-btn--sm">14:00</div>
+                  <div class="wf-btn wf-btn--sm">15:00</div>
+                  <div class="wf-btn wf-btn--sm" style="opacity:.45">16:00</div>
+                  <div class="wf-btn wf-btn--sm" style="opacity:.45">17:00</div>
+                </div>
+                <div class="wf-hint">Slot abu-abu tidak tersedia.</div>
+              </div>
+
+              <div class="wf-field">
+                <label>Catatan (opsional)</label>
+                <div class="wf-textarea">Tambahkan catatan untuk teknisi…</div>
+              </div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="spread">
+              <div class="wf-btn">← Kembali</div>
+              <div class="wf-btn wf-btn--primary">Lanjut ke Kontak →</div>
+            </div>
+          </div>
+
+          <!-- Ringkasan -->
+          <aside style="flex:1;min-width:0">
+            <div class="wf-card" style="position:sticky;top:16px">
+              <div class="spread mb-0"><h3 style="margin:0;font-size:14px">Ringkasan Booking</h3><span class="wf-badge">Draft</span></div>
+              <div class="divider"></div>
+              <div class="stack-sm" style="font-size:12.5px">
+                <div class="spread"><span class="muted">Layanan</span><b>Ganti Oli Mesin</b></div>
+                <div class="spread"><span class="muted">Kendaraan</span><b>Toyota Avanza</b></div>
+                <div class="spread"><span class="muted">Jadwal</span><b>10:00</b></div>
+                <div class="spread"><span class="muted">Lokasi</span><b>Cabang Utama</b></div>
+              </div>
+              <div class="divider"></div>
+              <div class="spread">
+                <span class="muted" style="font-size:12px">Estimasi</span>
+                <b style="font-size:15px">Rp —</b>
+              </div>
+              <div class="wf-hint">Total &amp; pajak dihitung server saat konfirmasi.</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile note frame -->
+  <div class="wf-row" style="gap:24px;align-items:flex-start;margin-top:8px">
+    <div class="wf-mobile">
+      <div class="wf-mobile-bar">adyanprocare.com/booking</div>
+      <div class="wf-header" style="padding-top:10px;padding-bottom:10px">
+        <div class="wf-logo"><span class="mark">A</span> Booking</div>
+        <div class="wf-header-actions"><div class="wf-btn wf-btn--sm">✕</div></div>
+      </div>
+      <div class="wf-container" style="padding-top:14px">
+        <div class="wf-stepper" style="gap:4px;margin-bottom:14px">
+          <div class="wf-step done"><span class="num">✓</span></div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step done"><span class="num">✓</span></div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step current"><span class="num">3</span></div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step"><span class="num">4</span></div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step"><span class="num">5</span></div>
+        </div>
+        <div class="wf-card" style="padding:12px">
+          <div class="wf-line w-60"></div>
+          <div class="wf-grid wf-grid-4 mt-12" style="gap:6px">
+            <div class="wf-btn wf-btn--sm" style="padding:6px 4px;font-size:10px">09:00</div>
+            <div class="wf-btn wf-btn--sm wf-btn--primary" style="padding:6px 4px;font-size:10px">10:00</div>
+            <div class="wf-btn wf-btn--sm" style="padding:6px 4px;font-size:10px">11:00</div>
+            <div class="wf-btn wf-btn--sm" style="padding:6px 4px;font-size:10px">13:00</div>
+          </div>
+        </div>
+        <!-- ringkasan ringkas mobile -->
+        <div class="wf-card mt-12" style="padding:10px;background:var(--fill-soft)">
+          <div class="spread"><span class="muted" style="font-size:11px">Ganti Oli · 10:00</span><span style="font-size:11px;font-weight:700">Rp —</span></div>
+        </div>
+        <div class="wf-btn wf-btn--primary wf-btn--block mt-12">Lanjut →</div>
+      </div>
+    </div>
+    <div style="flex:1;min-width:240px">
+      <div class="wf-notes">
+        <h4>Perilaku mobile</h4>
+        <ol>
+          <li><span class="n">•</span><span>Satu langkah per layar; ringkasan booking diringkas menjadi kartu di bawah form.</span></li>
+          <li><span class="n">•</span><span>Tombol navigasi (Kembali/Lanjut) menempel di bawah layar.</span></li>
+          <li><span class="n">•</span><span>Stepper menyusut menjadi nomor saja untuk menghemat ruang.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="wf-notes" style="margin-top:22px">
+    <h4>Anotasi</h4>
+    <ol>
+      <li><span class="n">1</span><span><b>Alur bertahap</b>: Layanan → Kendaraan → Jadwal → Kontak → Konfirmasi. Satu langkah fokus per layar.</span></li>
+      <li><span class="n">2</span><span><b>Ringkasan persisten</b> di kanan (desktop) memuat pilihan saat ini; total dihitung server, bukan di klien.</span></li>
+      <li><span class="n">3</span><span><b>Guest tanpa akun</b>: langkah Kontak hanya meminta data yang perlu; verifikasi WhatsApp mengikuti kebijakan yang belum final.</span></li>
+      <li><span class="n">4</span><span><b>Validasi &amp; state</b>: error per field, pending state saat mengirim, dan cegah kirim ganda dengan <code>Idempotency-Key</code>.</span></li>
+    </ol>
+  </div>
+
+</div>
+</body>
+</html>

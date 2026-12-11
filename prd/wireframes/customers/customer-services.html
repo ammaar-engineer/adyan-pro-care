@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Katalog Layanan — Wireframe Customer</title>
+<link rel="stylesheet" href="assets/wireframe.css" />
+</head>
+<body>
+<div class="wf-shell">
+
+  <header class="wf-doc-head">
+    <div>
+      <div class="eyebrow">Customer Webstore · Wireframe</div>
+      <h1>Katalog Layanan <span class="marker">1</span></h1>
+    </div>
+    <div class="route">GET /services</div>
+  </header>
+
+  <div class="wf-meta">
+    <span class="wf-chip">Tujuan: menemukan layanan yang tepat</span>
+    <span class="wf-chip">Filter + pencarian</span>
+    <span class="wf-chip">Publik</span>
+  </div>
+
+  <div class="wf-browser">
+    <div class="wf-browser-bar">
+      <span class="wf-dot"></span><span class="wf-dot"></span><span class="wf-dot"></span>
+      <span class="wf-url">adyanprocare.com/services</span>
+    </div>
+
+    <div class="wf-page">
+      <div class="wf-header">
+        <div class="wf-logo"><span class="mark">A</span> AdyanPro Care</div>
+        <nav class="wf-nav">
+          <span>Beranda</span>
+          <span class="active">Layanan</span>
+          <span>Booking</span>
+          <span>Tracking</span>
+        </nav>
+        <div class="wf-header-actions">
+          <div class="wf-btn wf-btn--sm">Masuk</div>
+          <div class="wf-btn wf-btn--primary wf-btn--sm">Booking Sekarang</div>
+        </div>
+      </div>
+
+      <!-- Page title + search -->
+      <div class="wf-container" style="border-bottom:1px solid var(--line);background:var(--fill-soft)">
+        <span class="wf-eyebrow">Katalog</span>
+        <h2 style="margin:6px 0 14px;font-size:24px;letter-spacing:-.02em">Pilih layanan kendaraan Anda</h2>
+        <div class="wf-row">
+          <div class="wf-input" style="flex:1;min-width:220px">🔍 Cari layanan…</div>
+          <div class="wf-select" style="width:180px">Semua kategori</div>
+          <div class="wf-select" style="width:180px">Semua kendaraan</div>
+        </div>
+      </div>
+
+      <div class="wf-container">
+        <div class="wf-row" style="align-items:flex-start;flex-wrap:nowrap">
+          <!-- Filter sidebar -->
+          <aside style="width:220px;flex:none" class="stack">
+            <div class="wf-card">
+              <div class="spread mb-0"><strong style="font-size:12.5px">Filter</strong><span class="muted" style="font-size:11px">Reset</span></div>
+              <div class="divider"></div>
+              <div class="stack-sm">
+                <div class="wf-line w-40"></div>
+                <div class="wf-line w-60"></div>
+                <div class="wf-line w-60"></div>
+                <div class="wf-line w-40"></div>
+              </div>
+              <div class="divider"></div>
+              <div class="stack-sm">
+                <div class="wf-line w-40"></div>
+                <div class="wf-line w-60"></div>
+                <div class="wf-line w-60"></div>
+              </div>
+              <div class="divider"></div>
+              <div class="stack-sm">
+                <div class="wf-line w-40"></div>
+                <div class="wf-line w-90"></div>
+              </div>
+            </div>
+            <div class="wf-card" style="background:var(--fill-soft)">
+              <div class="wf-line w-75"></div>
+              <div class="wf-line w-60 mt-8"></div>
+              <div class="wf-btn wf-btn--block wf-btn--sm mt-12">Butuh bantuan?</div>
+            </div>
+          </aside>
+
+          <!-- Results -->
+          <div style="flex:1;min-width:0">
+            <div class="spread" style="margin-bottom:14px">
+              <span class="soft" style="font-size:12px">Menampilkan 12 layanan</span>
+              <div class="wf-select" style="width:170px;font-size:12px">Urutkan: Populer</div>
+            </div>
+
+            <div class="wf-grid wf-grid-cards">
+              <!-- card -->
+              <div class="wf-card">
+                <div class="wf-ph wf-ph--img" style="min-height:96px;margin-bottom:10px">foto layanan</div>
+                <span class="wf-badge">Perawatan rutin</span>
+                <div class="wf-line w-90 mt-12"></div>
+                <div class="wf-line w-60 mt-8"></div>
+                <div class="spread mt-12">
+                  <div class="wf-line w-40"></div>
+                  <div class="wf-btn wf-btn--sm wf-btn--primary">Detail</div>
+                </div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-ph wf-ph--img" style="min-height:96px;margin-bottom:10px">foto layanan</div>
+                <span class="wf-badge">Perbaikan</span>
+                <div class="wf-line w-90 mt-12"></div>
+                <div class="wf-line w-60 mt-8"></div>
+                <div class="spread mt-12">
+                  <div class="wf-line w-40"></div>
+                  <div class="wf-btn wf-btn--sm wf-btn--primary">Detail</div>
+                </div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-ph wf-ph--img" style="min-height:96px;margin-bottom:10px">foto layanan</div>
+                <span class="wf-badge">Perawatan rutin</span>
+                <div class="wf-line w-90 mt-12"></div>
+                <div class="wf-line w-60 mt-8"></div>
+                <div class="spread mt-12">
+                  <div class="wf-line w-40"></div>
+                  <div class="wf-btn wf-btn--sm wf-btn--primary">Detail</div>
+                </div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-ph wf-ph--img" style="min-height:96px;margin-bottom:10px">foto layanan</div>
+                <span class="wf-badge">Paket</span>
+                <div class="wf-line w-90 mt-12"></div>
+                <div class="wf-line w-60 mt-8"></div>
+                <div class="spread mt-12">
+                  <div class="wf-line w-40"></div>
+                  <div class="wf-btn wf-btn--sm wf-btn--primary">Detail</div>
+                </div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-ph wf-ph--img" style="min-height:96px;margin-bottom:10px">foto layanan</div>
+                <span class="wf-badge">Perbaikan</span>
+                <div class="wf-line w-90 mt-12"></div>
+                <div class="wf-line w-60 mt-8"></div>
+                <div class="spread mt-12">
+                  <div class="wf-line w-40"></div>
+                  <div class="wf-btn wf-btn--sm wf-btn--primary">Detail</div>
+                </div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-ph wf-ph--img" style="min-height:96px;margin-bottom:10px">foto layanan</div>
+                <span class="wf-badge">Paket</span>
+                <div class="wf-line w-90 mt-12"></div>
+                <div class="wf-line w-60 mt-8"></div>
+                <div class="spread mt-12">
+                  <div class="wf-line w-40"></div>
+                  <div class="wf-btn wf-btn--sm wf-btn--primary">Detail</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="center mt-20">
+              <div class="pill-row" style="justify-content:center">
+                <div class="wf-btn wf-btn--sm">← Sebelumnya</div>
+                <div class="wf-btn wf-btn--sm wf-btn--primary">1</div>
+                <div class="wf-btn wf-btn--sm">2</div>
+                <div class="wf-btn wf-btn--sm">3</div>
+                <div class="wf-btn wf-btn--sm">Berikutnya →</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="wf-footer">
+        <div><div class="wf-logo"><span class="mark">A</span> AdyanPro Care</div><div class="wf-line w-90 mt-12"></div></div>
+        <div class="stack-sm"><div class="wf-line w-60"></div><div class="wf-line w-40"></div></div>
+        <div class="stack-sm"><div class="wf-line w-60"></div><div class="wf-line w-40"></div></div>
+        <div class="stack-sm"><div class="wf-line w-60"></div><div class="wf-line w-40"></div></div>
+      </footer>
+    </div>
+  </div>
+
+  <div class="wf-notes">
+    <h4>Anotasi</h4>
+    <ol>
+      <li><span class="n">1</span><span><b>Pencarian di atas</b>: kolom cari + dua filter cepat (kategori, kendaraan) langsung terlihat sebelum grid.</span></li>
+      <li><span class="n">2</span><span><b>Filter sidebar</b> di desktop; di mobile menjadi tombol “Filter” yang membuka drawer/bottom-sheet.</span></li>
+      <li><span class="n">3</span><span><b>Grid kartu</b> responsif (3–4 → 2 → 1 kolom). Setiap kartu menampilkan kategori, ringkasan, indikator harga, dan aksi Detail.</span></li>
+      <li><span class="n">•</span><span><b>Pagination/urutan dikendalikan API</b>; sertakan state kosong (“tidak ada hasil”) dengan saran reset filter.</span></li>
+    </ol>
+  </div>
+
+</div>
+</body>
+</html>

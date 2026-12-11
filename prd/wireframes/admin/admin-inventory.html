@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Inventory — Wireframe</title>
+<link rel="stylesheet" href="assets/admin-wireframe.css" />
+</head>
+<body>
+<div class="shell">
+  <header class="dochead">
+    <div><div class="eyebrow">Admin Dashboard · Wireframe</div><h1>Inventory <span class="marker">1</span></h1></div>
+    <div class="route">GET /admin/inventory</div>
+  </header>
+  <div class="meta">
+    <span class="chip">Template: List → Detail</span>
+    <span class="chip">Relasi: Material ↔ Work Order / Finance</span>
+    <span class="chip">Wajib autentikasi</span>
+  </div>
+
+  <div class="browser">
+    <div class="browserbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">admin.adyanprocare.com/admin/inventory</span></div>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand"><span class="brandmark">A</span> AdyanPro Admin</div>
+        <div class="navgroup"><div class="navlabel">Pelanggan &amp; Aset</div>
+          <div class="navitem"><span class="navicon"></span> Customers</div>
+          <div class="navitem"><span class="navicon"></span> Catalog</div>
+          <div class="navitem active"><span class="navicon"></span> Inventory</div>
+        </div>
+        <div class="navgroup"><div class="navlabel">Keuangan</div>
+          <div class="navitem"><span class="navicon"></span> Sales</div>
+          <div class="navitem"><span class="navicon"></span> Finance</div>
+        </div>
+        <div class="sidebarfoot">Role: Admin · v1.0</div>
+      </aside>
+
+      <div class="main">
+        <div class="topbar">
+          <div class="search">🔍 Cari material / SKU…</div>
+          <div class="topright"><span class="role">Role: Admin</span><span>🔔</span><div class="avatar">BS</div></div>
+        </div>
+        <div class="content">
+          <div class="crumb">Admin / Inventory</div>
+          <div class="pagehead">
+            <div><h2>Material &amp; Stock Ledger <span class="marker">2</span></h2><div class="subtitle">Stok material dan pergerakan keluar-masuk.</div></div>
+            <div class="actions"><div class="btn">Ekspor</div><div class="btn primary">+ Material</div></div>
+          </div>
+
+          <div class="grid g4" style="margin-bottom:14px">
+            <div class="card kpi"><div><div class="kpilabel">Total SKU</div><div class="kpivalue">64</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Stok rendah</div><div class="kpivalue">4</div><div class="kpihint">perlu restock</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Nilai stok</div><div class="kpivalue">Rp —</div><div class="kpihint">dari server</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Masuk bulan ini</div><div class="kpivalue">18</div></div><div class="kpiicon"></div></div>
+          </div>
+
+          <div class="split">
+            <div>
+              <div class="toolbar"><div class="input searchinput">🔍 Cari material</div><div class="select">Stok: Semua ▾</div><div class="select">Kategori ▾</div></div>
+              <div class="tablewrap">
+                <table class="table">
+                  <thead><tr><th>Material</th><th>SKU</th><th>Stok</th><th>Min</th><th>Status</th></tr></thead>
+                  <tbody>
+                    <tr><td class="link">Oli 5W-30 (4L)</td><td>OL-530</td><td>12</td><td>5</td><td><span class="badge teal">Aman</span></td></tr>
+                    <tr><td class="link">Freon R134a</td><td>FR-134</td><td>3</td><td>6</td><td><span class="badge red">Rendah</span></td></tr>
+                    <tr><td class="link">Filter Oli</td><td>FL-OL</td><td>20</td><td>8</td><td><span class="badge teal">Aman</span></td></tr>
+                    <tr><td class="link">Kampas Rem</td><td>BR-01</td><td>2</td><td>4</td><td><span class="badge red">Rendah</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Detail + ledger -->
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px">
+                <div><div class="eyebrow" style="font-size:9px">OL-530</div><h2 style="font-size:17px;margin:2px 0 0">Oli 5W-30 (4L)</h2><div class="subtitle">Stok: 12 · Min: 5</div></div>
+                <span class="badge teal">Aman</span>
+              </div>
+              <div class="tabs"><div class="tab active">Stock Ledger</div><div class="tab">Pemakaian</div></div>
+              <div class="tablewrap">
+                <table class="table">
+                  <thead><tr><th>Tanggal</th><th>Tipe</th><th>Qty</th><th>Ref</th></tr></thead>
+                  <tbody>
+                    <tr><td>12 Des</td><td>Keluar</td><td>-4</td><td class="link">WO-1180</td></tr>
+                    <tr><td>10 Des</td><td>Masuk</td><td>+20</td><td class="link">PO-0042</td></tr>
+                    <tr><td>08 Des</td><td>Keluar</td><td>-4</td><td class="link">WO-1170</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="callout" style="margin-top:10px">Pergerakan “Masuk” menaut ke pembelian di Finance; “Keluar” menaut ke Work Order.</div>
+              <div class="relationmap" style="margin-top:10px">
+                <span class="node current">Material</span><span class="arr">→</span><span class="node">Work Order</span><span class="arr">·</span><span class="node">Finance (PO)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="annotation">
+    <h3>Anotasi</h3>
+    <ol>
+      <li><span class="n">1</span><span><b>List → Detail</b>: ringkasan stok di atas, tabel material di kiri, ledger di kanan.</span></li>
+      <li><span class="n">2</span><span><b>KPI stok</b> (SKU, stok rendah, nilai stok) membantu triage restock.</span></li>
+      <li><span class="n">•</span><span><b>Stock ledger</b> = sumber kebenaran pergerakan; setiap baris menaut ke WO (keluar) atau Finance/PO (masuk).</span></li>
+      <li><span class="n">•</span><span><b>State</b>: stok rendah ditandai merah; empty &amp; error ditangani.</span></li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

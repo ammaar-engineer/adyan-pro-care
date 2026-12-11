@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Finance — Wireframe</title>
+<link rel="stylesheet" href="assets/admin-wireframe.css" />
+</head>
+<body>
+<div class="shell">
+  <header class="dochead">
+    <div><div class="eyebrow">Admin Dashboard · Wireframe</div><h1>Finance <span class="marker">1</span></h1></div>
+    <div class="route">GET /admin/finance</div>
+  </header>
+  <div class="meta">
+    <span class="chip">Template: List + Form</span>
+    <span class="chip">Relasi: Finance ← Sales / Inventory · → Reports</span>
+    <span class="chip">Wajib autentikasi</span>
+  </div>
+
+  <div class="browser">
+    <div class="browserbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">admin.adyanprocare.com/admin/finance</span></div>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand"><span class="brandmark">A</span> AdyanPro Admin</div>
+        <div class="navgroup"><div class="navlabel">Keuangan</div>
+          <div class="navitem"><span class="navicon"></span> Sales</div>
+          <div class="navitem active"><span class="navicon"></span> Finance</div>
+        </div>
+        <div class="navgroup"><div class="navlabel">Insight</div><div class="navitem"><span class="navicon"></span> Reports</div></div>
+        <div class="sidebarfoot">Role: Admin · v1.0</div>
+      </aside>
+
+      <div class="main">
+        <div class="topbar">
+          <div class="search">🔍 Cari transaksi…</div>
+          <div class="topright"><span class="role">Role: Admin</span><span>🔔</span><div class="avatar">BS</div></div>
+        </div>
+        <div class="content">
+          <div class="crumb">Admin / Finance</div>
+          <div class="pagehead">
+            <div><h2>Keuangan <span class="marker">2</span></h2><div class="subtitle">Akun, transaksi kas, dan pengeluaran.</div></div>
+            <div class="actions"><div class="select">Desember 2026 ▾</div><div class="btn primary">+ Transaksi</div></div>
+          </div>
+
+          <div class="grid g4" style="margin-bottom:14px">
+            <div class="card kpi"><div><div class="kpilabel">Saldo kas</div><div class="kpivalue">Rp —</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Pemasukan</div><div class="kpivalue">Rp —</div><div class="kpihint">dari Sales</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Pengeluaran</div><div class="kpivalue">Rp —</div><div class="kpihint">termasuk pembelian</div></div><div class="kpiicon"></div></div>
+            <div class="card kpi"><div><div class="kpilabel">Laba bersih</div><div class="kpivalue">Rp —</div><div class="kpihint">dari server</div></div><div class="kpiicon"></div></div>
+          </div>
+
+          <div class="tabs"><div class="tab active">Transaksi Kas</div><div class="tab">Akun</div><div class="tab">Pengeluaran</div></div>
+
+          <div class="split">
+            <div>
+              <div class="toolbar"><div class="input searchinput">🔍 Cari transaksi</div><div class="select">Tipe: Semua ▾</div><div class="select">Akun ▾</div></div>
+              <div class="tablewrap">
+                <table class="table">
+                  <thead><tr><th>Tanggal</th><th>Deskripsi</th><th>Akun</th><th>Sumber</th><th>Jumlah</th></tr></thead>
+                  <tbody>
+                    <tr><td>12 Des</td><td class="strong">Pembayaran INV-2201</td><td>Kas</td><td class="link">Sales</td><td>Rp —</td></tr>
+                    <tr><td>10 Des</td><td class="strong">Pembelian oli (PO-0042)</td><td>Bank</td><td class="link">Inventory</td><td>Rp —</td></tr>
+                    <tr><td>08 Des</td><td class="strong">Operasional harian</td><td>Kas</td><td>Manual</td><td>Rp —</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="footerhint">Transaksi dari Sales/Inventory tercatat otomatis; baris manual dibuat lewat form.</div>
+            </div>
+
+            <!-- Form -->
+            <div class="card">
+              <div class="cardtitle">Catat Transaksi <span class="marker">3</span></div>
+              <div class="lines" style="gap:10px">
+                <div><div class="line w40"></div><div class="select" style="margin-top:6px">Tipe: Masuk/Keluar ▾</div></div>
+                <div><div class="line w40"></div><div class="select" style="margin-top:6px">Akun ▾</div></div>
+                <div><div class="line w40"></div><div class="input" style="margin-top:6px">Jumlah</div></div>
+                <div><div class="line w40"></div><div class="input" style="margin-top:6px">Keterangan</div></div>
+              </div>
+              <div class="actions" style="margin-top:12px"><div class="btn sm">Batal</div><div class="btn sm primary">Simpan</div></div>
+              <div class="relationmap" style="margin-top:12px">
+                <span class="node">Sales</span><span class="arr">→</span><span class="node current">Finance</span><span class="arr">←</span><span class="node">Inventory</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="annotation">
+    <h3>Anotasi</h3>
+    <ol>
+      <li><span class="n">1</span><span><b>List + Form</b>: transaksi kas di kiri, form pencatatan di kanan.</span></li>
+      <li><span class="n">2</span><span><b>KPI keuangan</b> dari server; periode dapat difilter.</span></li>
+      <li><span class="n">3</span><span><b>Form transaksi</b> manual; transaksi otomatis berasal dari Sales &amp; Inventory (pembelian).</span></li>
+      <li><span class="n">•</span><span><b>Relasi</b>: pemasukan dari Sales, pengeluaran dari Inventory/pembelian; ringkasan masuk ke Reports.</span></li>
+      <li><span class="n">•</span><span><b>Guard</b>: aksi keuangan sensitif → konfirmasi &amp; permission role.</span></li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

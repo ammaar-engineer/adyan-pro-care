@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wireframe Customer — AdyanPro Care</title>
+<link rel="stylesheet" href="assets/wireframe.css" />
+<style>
+  .cover {
+    max-width: 1180px; margin: 0 auto; padding: 44px 20px 72px;
+  }
+  .cover-head { border-bottom: 2px solid var(--ink); padding-bottom: 22px; margin-bottom: 28px; }
+  .cover-head .eyebrow { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); font-weight: 700; }
+  .cover-head h1 { margin: 8px 0 10px; font-size: 34px; letter-spacing: -.03em; }
+  .cover-head p { margin: 0; max-width: 720px; color: var(--ink-soft); font-size: 14px; }
+  .cover-group { margin: 30px 0 14px; display: flex; align-items: baseline; gap: 12px; }
+  .cover-group h2 { margin: 0; font-size: 15px; letter-spacing: .02em; text-transform: uppercase; }
+  .cover-group .count { font-family: var(--mono); font-size: 11px; color: var(--ink-mute); }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 12px; color: var(--ink-soft); margin-top: 10px; }
+  .legend span { display: inline-flex; align-items: center; gap: 7px; }
+  .sw { width: 14px; height: 14px; border-radius: 4px; border: 1px solid var(--line-strong); display: inline-block; }
+  .sw-accent { background: var(--accent); border-color: var(--accent); }
+  .sw-fill { background: var(--fill); }
+  .sw-dash { background: var(--fill-soft); border-style: dashed; }
+</style>
+</head>
+<body>
+<main class="cover">
+
+  <header class="cover-head">
+    <div class="eyebrow">AdyanPro Care · Design Deliverable</div>
+    <h1>Wireframe Customer Webstore</h1>
+    <p>Wireframe low-fidelity untuk seluruh rute <strong>Customer Webstore</strong> yang tercantum di
+      <code>prd/MVP.md</code>. Fokus pada struktur, hierarki, dan alur—bukan visual final. Warna hanya
+      memakai token primer yang tercantum di PRD (<code>#0F766E</code>); palet lain belum diasumsikan.</p>
+    <div class="legend">
+      <span><i class="sw sw-accent"></i> Aksi utama / elemen aktif</span>
+      <span><i class="sw sw-fill"></i> Blok konten</span>
+      <span><i class="sw sw-dash"></i> Placeholder gambar / konten dinamis</span>
+      <span><b class="marker" style="margin:0">1</b> Penanda anotasi</span>
+    </div>
+  </header>
+
+  <div class="cover-group"><h2>Halaman Customer</h2><span class="count">7 rute</span></div>
+  <div class="wf-index-grid">
+
+    <a class="wf-index-card" href="customer-home.html">
+      <div class="thumb">
+        <div class="wf-line title" style="width:70%"></div>
+        <div class="wf-line w-90"></div>
+        <div class="wf-line w-60"></div>
+        <div class="wf-row" style="margin-top:6px"><div class="wf-btn wf-btn--primary wf-btn--sm">CTA</div><div class="wf-btn wf-btn--sm">Sekunder</div></div>
+      </div>
+      <div class="body"><h3>Homepage</h3><div class="r">/</div><p>Hero, katalog unggulan, alur layanan, bukti kepercayaan.</p></div>
+    </a>
+
+    <a class="wf-index-card" href="customer-services.html">
+      <div class="thumb">
+        <div class="wf-line w-40"></div>
+        <div class="wf-row" style="margin-top:4px">
+          <div class="wf-card" style="flex:1;height:64px;padding:8px"></div>
+          <div class="wf-card" style="flex:1;height:64px;padding:8px"></div>
+          <div class="wf-card" style="flex:1;height:64px;padding:8px"></div>
+        </div>
+      </div>
+      <div class="body"><h3>Katalog Layanan</h3><div class="r">/services</div><p>Pencarian, filter, dan grid kartu layanan.</p></div>
+    </a>
+
+    <a class="wf-index-card" href="customer-service-detail.html">
+      <div class="thumb">
+        <div class="wf-row" style="height:100%">
+          <div class="wf-ph" style="flex:1.2">foto</div>
+          <div style="flex:1;display:grid;gap:6px;align-content:start">
+            <div class="wf-line title" style="width:80%"></div>
+            <div class="wf-line w-90"></div>
+            <div class="wf-line w-60"></div>
+            <div class="wf-btn wf-btn--primary wf-btn--sm" style="margin-top:6px">Booking</div>
+          </div>
+        </div>
+      </div>
+      <div class="body"><h3>Detail Layanan</h3><div class="r">/services/[slug]</div><p>Ringkasan, manfaat, cakupan, harga, CTA booking.</p></div>
+    </a>
+
+    <a class="wf-index-card" href="customer-booking.html">
+      <div class="thumb">
+        <div class="wf-stepper" style="gap:4px">
+          <div class="wf-step done"><span class="num">1</span></div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step current"><span class="num">2</span></div>
+          <div class="wf-step-sep"></div>
+          <div class="wf-step"><span class="num">3</span></div>
+        </div>
+        <div class="wf-row" style="margin-top:10px">
+          <div style="flex:1.5;display:grid;gap:6px"><div class="wf-input" style="height:26px"></div><div class="wf-input" style="height:26px"></div></div>
+          <div class="wf-card" style="flex:1;height:64px"></div>
+        </div>
+      </div>
+      <div class="body"><h3>Wizard Booking</h3><div class="r">/booking</div><p>Stepper, langkah bertahap, ringkasan booking.</p></div>
+    </a>
+
+    <a class="wf-index-card" href="customer-booking-confirmation.html">
+      <div class="thumb" style="place-items:center;text-align:center;align-content:center">
+        <div style="width:34px;height:34px;border-radius:50%;border:2px solid var(--accent);display:grid;place-items:center;color:var(--accent);font-weight:800;margin:0 auto 8px">✓</div>
+        <div class="wf-line title" style="width:60%;margin:0 auto"></div>
+        <div class="wf-line w-40" style="margin:6px auto 0"></div>
+      </div>
+      <div class="body"><h3>Konfirmasi Booking</h3><div class="r">/booking/confirmation/[reference]</div><p>Status, referensi, langkah berikutnya, tracking.</p></div>
+    </a>
+
+    <a class="wf-index-card" href="customer-tracking.html">
+      <div class="thumb">
+        <div class="wf-card" style="margin-bottom:6px"><div class="wf-line w-60"></div></div>
+        <div class="wf-line w-90"></div>
+        <div class="wf-line w-75"></div>
+        <div class="wf-line w-40"></div>
+      </div>
+      <div class="body"><h3>Tracking Guest</h3><div class="r">/tracking/[token]</div><p>Verifikasi akses, status, timeline proses.</p></div>
+    </a>
+
+    <a class="wf-index-card" href="customer-account.html">
+      <div class="thumb">
+        <div class="wf-row" style="height:100%">
+          <div style="flex:.7;display:grid;gap:5px;align-content:start">
+            <div class="wf-line w-90"></div><div class="wf-line w-75"></div><div class="wf-line w-75"></div><div class="wf-line w-75"></div>
+          </div>
+          <div style="flex:1.3;display:grid;gap:5px;align-content:start">
+            <div class="wf-line title" style="width:70%"></div><div class="wf-line w-90"></div><div class="wf-line w-60"></div>
+          </div>
+        </div>
+      </div>
+      <div class="body"><h3>Akun Pelanggan</h3><div class="r">/account/*</div><p>Layout akun: profil, kendaraan, booking, invoice, warranty.</p></div>
+    </a>
+
+  </div>
+
+  <div class="cover-group" style="margin-top:40px"><h2>Referensi lintas halaman</h2></div>
+  <div class="wf-notes">
+    <h4>Catatan perencanaan</h4>
+    <ol>
+      <li><span class="n">•</span><span><b>Header &amp; footer konsisten</b> dipakai di seluruh halaman publik. Header berisi logo, navigasi, akses akun, dan CTA booking.</span></li>
+      <li><span class="n">•</span><span><b>Mobile-first</b>: navigasi menjadi menu ringkas, grid menjadi satu kolom, CTA utama tetap terlihat.</span></li>
+      <li><span class="n">•</span><span><b>Guest flow</b>: booking dan tracking tidak memaksa pembuatan akun. Data sensitif di konfirmasi/tracking hanya tampil setelah otorisasi sesuai kebijakan.</span></li>
+      <li><span class="n">•</span><span><b>Token warna</b> dibatasi pada primary <code>#0F766E</code> dan hover <code>#115E59</code>; warna lain menunggu design system final.</span></li>
+    </ol>
+  </div>
+
+</main>
+</body>
+</html>

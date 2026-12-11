@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tracking Guest — Wireframe Customer</title>
+<link rel="stylesheet" href="assets/wireframe.css" />
+</head>
+<body>
+<div class="wf-shell">
+
+  <header class="wf-doc-head">
+    <div>
+      <div class="eyebrow">Customer Webstore · Wireframe</div>
+      <h1>Tracking Guest <span class="marker">1</span></h1>
+    </div>
+    <div class="route">GET /tracking/[token]</div>
+  </header>
+
+  <div class="wf-meta">
+    <span class="wf-chip">Tujuan: pantau progres secara aman</span>
+    <span class="wf-chip">Token/OTP sebelum data tampil</span>
+    <span class="wf-chip">Read-only</span>
+  </div>
+
+  <div class="wf-browser">
+    <div class="wf-browser-bar">
+      <span class="wf-dot"></span><span class="wf-dot"></span><span class="wf-dot"></span>
+      <span class="wf-url">adyanprocare.com/tracking/••••••••</span>
+    </div>
+
+    <div class="wf-page">
+      <div class="wf-header">
+        <div class="wf-logo"><span class="mark">A</span> AdyanPro Care</div>
+        <div class="wf-header-actions"><div class="wf-btn wf-btn--sm">Beranda</div></div>
+      </div>
+
+      <div class="wf-container">
+        <div class="wf-row" style="align-items:flex-start;flex-wrap:nowrap;gap:24px">
+
+          <!-- GATE: verifikasi -->
+          <div style="flex:1;min-width:0">
+            <div class="wf-card" style="max-width:440px">
+              <div class="wf-badge">🔒 Verifikasi</div>
+              <h3 style="margin:10px 0 8px;font-size:16px">Konfirmasi akses tracking</h3>
+              <p class="soft" style="font-size:12.5px;margin:0 0 16px">Masukkan kode OTP yang dikirim ke WhatsApp terdaftar untuk melihat status booking.</p>
+              <div class="wf-field">
+                <label>Kode OTP</label>
+                <div class="wf-row" style="gap:8px">
+                  <div class="wf-input center" style="font-family:var(--mono);font-size:18px">•</div>
+                  <div class="wf-input center" style="font-family:var(--mono);font-size:18px">•</div>
+                  <div class="wf-input center" style="font-family:var(--mono);font-size:18px">•</div>
+                  <div class="wf-input center" style="font-family:var(--mono);font-size:18px">•</div>
+                </div>
+                <div class="wf-hint">Belum menerima kode? Kirim ulang (dibatasi).</div>
+              </div>
+              <div class="wf-btn wf-btn--primary wf-btn--block">Verifikasi &amp; Lihat Status</div>
+              <div class="wf-hint center mt-12">Mekanisme token vs OTP belum final di PRD.</div>
+            </div>
+          </div>
+
+          <!-- PREVIEW: status (setelah lolos) -->
+          <div style="flex:1.15;min-width:0">
+            <div class="wf-card">
+              <div class="spread mb-0">
+                <div>
+                  <div class="muted" style="font-size:11px">Booking</div>
+                  <div style="font-family:var(--mono);font-size:14px;font-weight:700">BK-2F9A-77KQ</div>
+                </div>
+                <span class="wf-badge wf-badge--accent">Sedang dikerjakan</span>
+              </div>
+              <div class="divider"></div>
+
+              <!-- Progress -->
+              <div class="wf-section" style="padding-top:0">
+                <div class="wf-section-head"><h3>Status Proses <span class="marker">2</span></h3></div>
+                <ul class="wf-timeline">
+                  <li class="done">
+                    <span class="dot">✓</span>
+                    <div><b style="font-size:12.5px">Booking dikonfirmasi</b><div class="wf-line w-40 mt-8"></div></div>
+                  </li>
+                  <li class="done">
+                    <span class="dot">✓</span>
+                    <div><b style="font-size:12.5px">Kendaraan diterima</b><div class="wf-line w-60 mt-8"></div></div>
+                  </li>
+                  <li class="current">
+                    <span class="dot">●</span>
+                    <div><b style="font-size:12.5px">Pengerjaan servis</b><div class="wf-line w-75 mt-8"></div><div class="wf-line w-40 mt-8"></div></div>
+                  </li>
+                  <li>
+                    <span class="dot"></span>
+                    <div><b style="font-size:12.5px" class="muted">Quality check</b><div class="wf-line w-40 mt-8"></div></div>
+                  </li>
+                  <li>
+                    <span class="dot"></span>
+                    <div><b style="font-size:12.5px" class="muted">Siap diambil</b><div class="wf-line w-40 mt-8"></div></div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Info ringkas setelah lolos -->
+        <div class="wf-card mt-16">
+          <div class="wf-grid wf-grid-4">
+            <div><div class="muted" style="font-size:11px">Layanan</div><div style="font-weight:700;font-size:13px">Ganti Oli</div></div>
+            <div><div class="muted" style="font-size:11px">Kendaraan</div><div style="font-weight:700;font-size:13px">Avanza · B 1234 XYZ</div></div>
+            <div><div class="muted" style="font-size:11px">Teknisi</div><div style="font-weight:700;font-size:13px">—</div></div>
+            <div><div class="muted" style="font-size:11px">Estimasi selesai</div><div style="font-weight:700;font-size:13px">± 45 mnt</div></div>
+          </div>
+          <div class="wf-hint mt-12">Hanya data yang diperlukan; jangan tampilkan kontak penuh atau detail pembayaran.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wf-notes">
+    <h4>Anotasi</h4>
+    <ol>
+      <li><span class="n">1</span><span><b>Gerbang akses dulu</b>: status tidak tampil sebelum verifikasi (token bertanda tangan atau OTP WhatsApp sesuai keputusan yang disahkan).</span></li>
+      <li><span class="n">2</span><span><b>Timeline progres</b> menunjukkan posisi saat ini; langkah yang belum terjadi ditampilkan muted.</span></li>
+      <li><span class="n">•</span><span><b>Reference saja tidak cukup</b>: jangan tampilkan data hanya karena reference mudah ditebak.</span></li>
+      <li><span class="n">•</span><span><b>Read-only</b>: tidak ada mutasi dari halaman tracking guest.</span></li>
+      <li><span class="n">•</span><span><b>Pratinjau di kanan</b> menunjukkan tampilan setelah verifikasi; saat belum lolos, panel ini tetap terkunci.</span></li>
+    </ol>
+  </div>
+
+</div>
+</body>
+</html>

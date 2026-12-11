@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Settings — Wireframe</title>
+<link rel="stylesheet" href="assets/admin-wireframe.css" />
+</head>
+<body>
+<div class="shell">
+  <header class="dochead">
+    <div><div class="eyebrow">Admin Dashboard · Wireframe</div><h1>Settings &amp; Role/Permission <span class="marker">1</span></h1></div>
+    <div class="route">GET /admin/settings</div>
+  </header>
+  <div class="meta">
+    <span class="chip">Template: Config</span>
+    <span class="chip">Permission map → mengatur akses semua modul</span>
+    <span class="chip">Wajib autentikasi</span>
+  </div>
+
+  <div class="browser">
+    <div class="browserbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">admin.adyanprocare.com/admin/settings</span></div>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand"><span class="brandmark">A</span> AdyanPro Admin</div>
+        <div class="navgroup"><div class="navlabel">Sistem</div><div class="navitem active"><span class="navicon"></span> Settings</div></div>
+        <div class="sidebarfoot">Role: Admin · v1.0</div>
+      </aside>
+
+      <div class="main">
+        <div class="topbar">
+          <div class="search">🔍 Cari pengaturan…</div>
+          <div class="topright"><span class="role">Role: Admin</span><span>🔔</span><div class="avatar">BS</div></div>
+        </div>
+        <div class="content">
+          <div class="crumb">Admin / Settings</div>
+          <div class="pagehead">
+            <div><h2>Pengaturan <span class="marker">2</span></h2><div class="subtitle">Konfigurasi sistem dan hak akses.</div></div>
+            <div class="actions"><div class="btn">Batal</div><div class="btn primary">Simpan</div></div>
+          </div>
+
+          <div class="split">
+            <!-- Sub-nav settings -->
+            <div class="card" style="padding:10px">
+              <div class="navgroup">
+                <div class="navitem active" style="color:var(--ink);background:var(--fill)"><span class="navicon"></span> Umum</div>
+                <div class="navitem" style="color:var(--soft)"><span class="navicon"></span> Role &amp; Permission</div>
+                <div class="navitem" style="color:var(--soft)"><span class="navicon"></span> Notifikasi</div>
+                <div class="navitem" style="color:var(--soft)"><span class="navicon"></span> Integrasi</div>
+              </div>
+              <div class="callout" style="margin-top:10px">Permission di sini mengatur visibilitas nav &amp; aksi; backend tetap otoritatif.</div>
+            </div>
+
+            <!-- Form area -->
+            <div class="card">
+              <div class="cardtitle">Role &amp; Permission Matrix <span class="marker">3</span></div>
+              <div class="tablewrap">
+                <table class="table">
+                  <thead><tr><th>Modul</th><th>Admin</th><th>Kasir</th><th>Teknisi</th><th>Finance</th></tr></thead>
+                  <tbody>
+                    <tr><td class="strong">Bookings</td><td><span class="badge teal">✓</span></td><td><span class="badge teal">✓</span></td><td><span class="badge">—</span></td><td><span class="badge">—</span></td></tr>
+                    <tr><td class="strong">Work Orders</td><td><span class="badge teal">✓</span></td><td><span class="badge">—</span></td><td><span class="badge teal">✓</span></td><td><span class="badge">—</span></td></tr>
+                    <tr><td class="strong">Sales</td><td><span class="badge teal">✓</span></td><td><span class="badge teal">✓</span></td><td><span class="badge">—</span></td><td><span class="badge teal">✓</span></td></tr>
+                    <tr><td class="strong">Finance</td><td><span class="badge teal">✓</span></td><td><span class="badge">—</span></td><td><span class="badge">—</span></td><td><span class="badge teal">✓</span></td></tr>
+                    <tr><td class="strong">HR</td><td><span class="badge teal">✓</span></td><td><span class="badge">—</span></td><td><span class="badge">—</span></td><td><span class="badge">—</span></td></tr>
+                    <tr><td class="strong">Settings</td><td><span class="badge teal">✓</span></td><td><span class="badge">—</span></td><td><span class="badge">—</span></td><td><span class="badge">—</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="footerhint">Matriks final masih keputusan terbuka (lihat PRD §6). Ini contoh struktur.</div>
+
+              <div class="cardtitle" style="margin:14px 0 8px">Pengaturan umum</div>
+              <div class="grid g2" style="gap:10px">
+                <div><div class="line w40"></div><div class="input" style="margin-top:6px">Nama bisnis</div></div>
+                <div><div class="line w40"></div><div class="select" style="margin-top:6px">Timezone ▾</div></div>
+                <div><div class="line w40"></div><div class="input" style="margin-top:6px">Mata uang</div></div>
+                <div><div class="line w40"></div><div class="select" style="margin-top:6px">Format tanggal ▾</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="annotation">
+    <h3>Anotasi</h3>
+    <ol>
+      <li><span class="n">1</span><span><b>Template Config</b>: sub-nav pengaturan + form, dengan Simpan/Batal di header.</span></li>
+      <li><span class="n">2</span><span><b>Sub-nav</b>: Umum, Role &amp; Permission, Notifikasi, Integrasi.</span></li>
+      <li><span class="n">3</span><span><b>Permission matrix</b> menentukan visibilitas modul per role; backend tetap memvalidasi otoritatif (401/403).</span></li>
+      <li><span class="n">•</span><span><b>Guard</b>: perubahan permission sensitif → konfirmasi &amp; audit; matrix final menunggu keputusan.</span></li>
+      <li><span class="n">•</span><span><b>Timezone eksplisit</b> memengaruhi seluruh tampilan tanggal di modul lain.</span></li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

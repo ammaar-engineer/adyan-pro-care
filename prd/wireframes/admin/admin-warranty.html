@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Admin Warranty — Wireframe</title>
+<link rel="stylesheet" href="assets/admin-wireframe.css" />
+</head>
+<body>
+<div class="shell">
+  <header class="dochead">
+    <div><div class="eyebrow">Admin Dashboard · Wireframe</div><h1>Warranty <span class="marker">1</span></h1></div>
+    <div class="route">GET /admin/warranty</div>
+  </header>
+  <div class="meta">
+    <span class="chip">Template: List → Detail</span>
+    <span class="chip">Relasi: Warranty → Customer / WO / Invoice</span>
+    <span class="chip">Wajib autentikasi</span>
+  </div>
+
+  <div class="browser">
+    <div class="browserbar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">admin.adyanprocare.com/admin/warranty</span></div>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="brand"><span class="brandmark">A</span> AdyanPro Admin</div>
+        <div class="navgroup"><div class="navlabel">Operasional</div>
+          <div class="navitem"><span class="navicon"></span> Work Orders</div>
+        </div>
+        <div class="navgroup"><div class="navlabel">Purna Jual</div><div class="navitem active"><span class="navicon"></span> Warranty</div></div>
+        <div class="sidebarfoot">Role: Admin · v1.0</div>
+      </aside>
+
+      <div class="main">
+        <div class="topbar">
+          <div class="search">🔍 Cari warranty / klaim…</div>
+          <div class="topright"><span class="role">Role: Admin</span><span>🔔</span><div class="avatar">BS</div></div>
+        </div>
+        <div class="content">
+          <div class="crumb">Admin / Warranty</div>
+          <div class="pagehead">
+            <div><h2>Warranty &amp; Klaim <span class="marker">2</span></h2><div class="subtitle">Garansi pekerjaan dan penanganan klaim.</div></div>
+            <div class="actions"><div class="btn">Ekspor</div><div class="btn primary">+ Klaim</div></div>
+          </div>
+
+          <div class="toolbar">
+            <div class="input searchinput">🔍 Cari warranty / pelanggan</div>
+            <div class="select">Status: Semua ▾</div>
+            <div class="select">Jenis ▾</div>
+            <div class="btn sm">Reset</div>
+          </div>
+
+          <div class="tablewrap">
+            <table class="table">
+              <thead><tr><th>Warranty</th><th>Pelanggan</th><th>Sumber</th><th>Berlaku s/d</th><th>Status</th><th>Aksi</th></tr></thead>
+              <tbody>
+                <tr><td class="link">WR-0044</td><td class="strong">Budi Santoso</td><td>INV-2201</td><td>12 Jan 2027</td><td><span class="badge teal">Aktif</span></td><td><span class="link">Buka</span></td></tr>
+                <tr><td class="link">WR-0043</td><td class="strong">Siti Aminah</td><td>INV-2200</td><td>10 Jan 2027</td><td><span class="badge warn">Klaim diajukan</span></td><td><span class="link">Buka</span></td></tr>
+                <tr><td class="link">WR-0040</td><td class="strong">Andi Wijaya</td><td>INV-2198</td><td>01 Jan 2027</td><td><span class="badge">Berakhir</span></td><td><span class="link">Buka</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="section">
+            <div class="sectionhead"><h3>Detail Klaim (contoh WR-0043) <span class="marker">3</span></h3><span class="chip">Sub-rute /admin/warranty/[id]</span></div>
+            <div class="split">
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:12px">
+                  <div><div class="eyebrow" style="font-size:9px">Warranty</div><h2 style="font-size:18px;margin:3px 0 0">WR-0043</h2><div class="subtitle">Siti Aminah · dari INV-2200</div></div>
+                  <span class="badge warn">Klaim diajukan</span>
+                </div>
+                <div class="tabs"><div class="tab active">Ringkasan</div><div class="tab">Klaim</div><div class="tab">Riwayat</div></div>
+                <div class="cardtitle">Alur penanganan klaim <span class="marker">4</span></div>
+                <ul class="timeline">
+                  <li><span class="tdot done"></span><div><b>Klaim diajukan pelanggan</b> · 11 Des</div></li>
+                  <li><span class="tdot"></span><div><b>Verifikasi garansi</b> · menunggu</div></li>
+                  <li><span class="tdot"></span><div><b>Buat Work Order klaim</b></div></li>
+                  <li><span class="tdot"></span><div><b>Selesai</b></div></li>
+                </ul>
+                <div class="actions" style="margin-top:12px"><div class="btn sm">Setujui</div><div class="btn sm dark">Buat WO Klaim</div><div class="btn sm danger">Tolak</div></div>
+              </div>
+
+              <div class="card">
+                <div class="cardtitle">Record terkait <span class="marker">5</span></div>
+                <div class="recordlinks">
+                  <a class="record" href="admin-customers.html"><div><b>Siti Aminah</b><small>Pelanggan</small></div><span class="arrow">→</span></a>
+                  <a class="record" href="admin-sales.html"><div><b>INV-2200</b><small>Invoice asal</small></div><span class="arrow">→</span></a>
+                  <a class="record" href="admin-work-orders.html"><div><b>WO-1178</b><small>Work order asal</small></div><span class="arrow">→</span></a>
+                  <a class="record" href="admin-work-orders.html"><div><b>WO Klaim (baru)</b><small>Dibuat saat klaim disetujui</small></div><span class="arrow">→</span></a>
+                </div>
+              </div>
+            </div>
+            <div class="relationmap" style="margin-top:12px">
+              <span class="node">Invoice/WO</span><span class="arr">→</span><span class="node current">Warranty</span><span class="arr">→</span><span class="node">Klaim</span><span class="arr">→</span><span class="node">Work Order</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="annotation">
+    <h3>Anotasi</h3>
+    <ol>
+      <li><span class="n">1</span><span><b>List → Detail</b>: warranty per status (Aktif/Klaim/Berakhir).</span></li>
+      <li><span class="n">2</span><span><b>Kolom “Sumber”</b> menghubungkan warranty ke invoice/WO asal.</span></li>
+      <li><span class="n">3</span><span><b>Detail klaim</b> dengan alur penanganan dan aksi keputusan.</span></li>
+      <li><span class="n">4</span><span><b>Alur klaim</b> berujung ke pembuatan Work Order klaim.</span></li>
+      <li><span class="n">5</span><span><b>Record terkait</b>: Pelanggan, Invoice, WO asal, dan WO klaim baru.</span></li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

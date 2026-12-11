@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Konfirmasi Booking — Wireframe Customer</title>
+<link rel="stylesheet" href="assets/wireframe.css" />
+</head>
+<body>
+<div class="wf-shell">
+
+  <header class="wf-doc-head">
+    <div>
+      <div class="eyebrow">Customer Webstore · Wireframe</div>
+      <h1>Konfirmasi Booking <span class="marker">1</span></h1>
+    </div>
+    <div class="route">GET /booking/confirmation/[reference]</div>
+  </header>
+
+  <div class="wf-meta">
+    <span class="wf-chip">Tujuan: menegaskan hasil &amp; langkah berikutnya</span>
+    <span class="wf-chip">Data sensitif dilindungi</span>
+    <span class="wf-chip">Publik terbatas</span>
+  </div>
+
+  <div class="wf-browser">
+    <div class="wf-browser-bar">
+      <span class="wf-dot"></span><span class="wf-dot"></span><span class="wf-dot"></span>
+      <span class="wf-url">adyanprocare.com/booking/confirmation/BK-2F9A…</span>
+    </div>
+
+    <div class="wf-page">
+      <div class="wf-header">
+        <div class="wf-logo"><span class="mark">A</span> AdyanPro Care</div>
+        <div class="wf-header-actions"><div class="wf-btn wf-btn--sm">Beranda</div></div>
+      </div>
+
+      <div class="wf-container" style="max-width:760px;margin:0 auto">
+        <!-- Status hero -->
+        <div class="center" style="padding:14px 0 8px">
+          <div style="width:52px;height:52px;border-radius:50%;border:2px solid var(--accent);color:var(--accent);display:grid;place-items:center;font-size:24px;font-weight:800;margin:0 auto 14px">✓</div>
+          <h2 style="margin:0 0 6px;font-size:24px;letter-spacing:-.02em">Booking berhasil dibuat</h2>
+          <p class="soft" style="margin:0;font-size:13px">Kami telah mengirim detail ke WhatsApp Anda.</p>
+        </div>
+
+        <!-- Referensi -->
+        <div class="wf-card center mt-16" style="background:var(--fill-soft)">
+          <div class="muted" style="font-size:11px;letter-spacing:.1em;text-transform:uppercase">Nomor Referensi</div>
+          <div style="font-family:var(--mono);font-size:22px;font-weight:800;letter-spacing:.04em;margin-top:6px">BK-2F9A-77KQ</div>
+          <div class="wf-hint">Simpan nomor ini. Jangan bagikan tautan/referensi ke orang lain.</div>
+        </div>
+
+        <!-- Ringkasan -->
+        <div class="wf-card mt-16">
+          <div class="spread mb-0"><h3 style="margin:0;font-size:14px">Ringkasan Booking <span class="marker">2</span></h3><span class="wf-badge wf-badge--accent">Terkonfirmasi</span></div>
+          <div class="divider"></div>
+          <div class="wf-kv">
+            <dt>Layanan</dt><dd>Ganti Oli Mesin</dd>
+            <dt>Kendaraan</dt><dd>Toyota Avanza · B 1234 XYZ</dd>
+            <dt>Jadwal</dt><dd>Sab, 13 Des 2026 · 10:00</dd>
+            <dt>Lokasi</dt><dd>Cabang Utama</dd>
+            <dt>Nama</dt><dd>Budi S.</dd>
+          </div>
+          <div class="divider"></div>
+          <div class="spread">
+            <span class="muted" style="font-size:12px">Estimasi biaya</span>
+            <b style="font-size:15px">Rp —</b>
+          </div>
+        </div>
+
+        <!-- Langkah berikutnya -->
+        <div class="wf-card mt-16">
+          <h3 style="margin:0 0 12px;font-size:14px">Langkah berikutnya <span class="marker">3</span></h3>
+          <div class="wf-grid wf-grid-3">
+            <div class="stack-sm">
+              <div class="wf-badge wf-badge--solid">1</div>
+              <div class="wf-line w-90"></div><div class="wf-line w-60"></div>
+            </div>
+            <div class="stack-sm">
+              <div class="wf-badge wf-badge--solid">2</div>
+              <div class="wf-line w-90"></div><div class="wf-line w-60"></div>
+            </div>
+            <div class="stack-sm">
+              <div class="wf-badge wf-badge--solid">3</div>
+              <div class="wf-line w-90"></div><div class="wf-line w-60"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="wf-row mt-20" style="gap:12px">
+          <div class="wf-btn wf-btn--primary" style="flex:1">Lacak Status Booking <span class="marker" style="margin-left:8px">4</span></div>
+          <div class="wf-btn" style="flex:1">Tambah ke Kalender</div>
+        </div>
+        <div class="wf-btn wf-btn--ghost wf-btn--block mt-12">Lihat Panduan Persiapan Kedatangan</div>
+
+        <!-- Security note -->
+        <div class="wf-card mt-20" style="border-style:dashed;background:var(--fill-soft)">
+          <div class="spread" style="align-items:flex-start">
+            <div>
+              <strong style="font-size:12.5px">Keamanan data</strong>
+              <div class="wf-line w-90 mt-8"></div>
+              <div class="wf-line w-75 mt-8"></div>
+            </div>
+            <span class="wf-badge">⚠ Akses terbatas</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wf-notes">
+    <h4>Anotasi</h4>
+    <ol>
+      <li><span class="n">1</span><span><b>Halaman konfirmasi</b> menegaskan keberhasilan hanya setelah server mengembalikan hasil yang valid.</span></li>
+      <li><span class="n">2</span><span><b>Ringkasan</b> menampilkan data yang diperlukan saja; sembunyikan data pribadi yang tidak perlu.</span></li>
+      <li><span class="n">3</span><span><b>Langkah berikutnya</b> jelas: datang tepat waktu, bawa dokumen, dsb.</span></li>
+      <li><span class="n">4</span><span><b>Tracking aman</b>: tautan tracking harus bertoken (bukan berbasis reference yang mudah ditebak). Bila kebijakan OTP WhatsApp dipilih, verifikasi dilakukan sebelum data ditampilkan.</span></li>
+      <li><span class="n">•</span><span><b>Reference bukan otorisasi</b>: halaman ini tidak boleh membocorkan detail sensitif hanya bermodal reference.</span></li>
+    </ol>
+  </div>
+
+</div>
+</body>
+</html>
