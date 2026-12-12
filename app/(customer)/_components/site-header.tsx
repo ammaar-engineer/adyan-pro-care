@@ -96,7 +96,7 @@ export function SiteHeader() {
             </ButtonLink>
           ) : null}
           <ButtonLink
-            href="/account"
+            href="/account/login"
             variant="default"
             size="sm"
             className="hidden sm:inline-flex"
