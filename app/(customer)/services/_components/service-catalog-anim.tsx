@@ -9,6 +9,33 @@ import {
   useGSAP,
 } from "@/app/_lib/gsap";
 
+/** Intro halaman katalog: heading dan katalog masuk dengan stagger halus. */
+export function ServicesPageAnimation({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  const root = useRef<HTMLDivElement>(null);
+
+  useGSAP(
+    () => {
+      if (prefersReducedMotion()) return;
+
+      gsap
+        .timeline({ defaults: { ease: EASE, duration: DUR } })
+        .from("[data-services-heading]", { opacity: 0, y: 22, stagger: 0.1 })
+        .from(
+          "[data-services-catalog]",
+          { opacity: 0, y: 18, duration: 0.5 },
+          "-=0.25",
+        );
+    },
+    { scope: root },
+  );
+
+  return <div ref={root}>{children}</div>;
+}
+
 /**
  * Kartu layanan yang beranimasi saat filter/query berubah:
  * kartu lama fade-out cepat, kartu baru fade-in stagger.

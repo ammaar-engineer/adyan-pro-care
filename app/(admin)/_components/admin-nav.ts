@@ -1,14 +1,8 @@
 import type { ComponentType, SVGProps } from "react";
 import {
-  IconBox,
-  IconChart,
   IconClipboard,
   IconGrid,
-  IconReceipt,
-  IconSettings,
-  IconShield,
   IconUsers,
-  IconWallet,
 } from "@/app/_components/icons";
 
 type Icon = ComponentType<SVGProps<SVGSVGElement> & { size?: number }>;
@@ -28,41 +22,33 @@ export const ADMIN_NAV: AdminNavGroup[] = [
   {
     label: "Operasional",
     items: [
-      { href: "/admin", label: "Overview", icon: IconGrid },
-      { href: "/admin/bookings", label: "Bookings", icon: IconClipboard },
+      { href: "/admin", label: "Beranda", icon: IconGrid },
+      { href: "/admin/bookings", label: "Booking", icon: IconClipboard },
+      { href: "/admin/work-orders", label: "Pekerjaan", icon: IconClipboard },
+    ],
+  },
+  {
+    label: "Data",
+    items: [
+      { href: "/admin/customers", label: "Pelanggan", icon: IconUsers },
+      { href: "/admin/catalog", label: "Layanan", icon: IconGrid },
+    ],
+  },
+];
+
+/** Halaman pendukung tetap tersedia tetapi tidak ditonjolkan di navigasi MVP. */
+export const ADMIN_SECONDARY_NAV: AdminNavGroup[] = [
+  {
+    label: "Lainnya",
+    items: [
       { href: "/admin/surveys", label: "Surveys", icon: IconClipboard },
-      { href: "/admin/work-orders", label: "Work Orders", icon: IconClipboard },
+      { href: "/admin/inventory", label: "Inventory", icon: IconClipboard },
+      { href: "/admin/sales", label: "Sales", icon: IconClipboard },
+      { href: "/admin/finance", label: "Finance", icon: IconClipboard },
+      { href: "/admin/hr", label: "HR", icon: IconUsers },
+      { href: "/admin/warranty", label: "Warranty", icon: IconClipboard },
+      { href: "/admin/reports", label: "Reports", icon: IconGrid },
+      { href: "/admin/settings", label: "Settings", icon: IconGrid },
     ],
-  },
-  {
-    label: "Pelanggan & Aset",
-    items: [
-      { href: "/admin/customers", label: "Customers", icon: IconUsers },
-      { href: "/admin/catalog", label: "Catalog", icon: IconGrid },
-      { href: "/admin/inventory", label: "Inventory", icon: IconBox },
-    ],
-  },
-  {
-    label: "Keuangan",
-    items: [
-      { href: "/admin/sales", label: "Sales", icon: IconReceipt },
-      { href: "/admin/finance", label: "Finance", icon: IconWallet },
-    ],
-  },
-  {
-    label: "SDM",
-    items: [{ href: "/admin/hr", label: "HR", icon: IconUsers }],
-  },
-  {
-    label: "Purna Jual",
-    items: [{ href: "/admin/warranty", label: "Warranty", icon: IconShield }],
-  },
-  {
-    label: "Insight",
-    items: [{ href: "/admin/reports", label: "Reports", icon: IconChart }],
-  },
-  {
-    label: "Sistem",
-    items: [{ href: "/admin/settings", label: "Settings", icon: IconSettings }],
   },
 ];

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/app/_lib/utils";
-import { ADMIN_NAV } from "./admin-nav";
+import { ADMIN_NAV, ADMIN_SECONDARY_NAV } from "./admin-nav";
 
 export function AdminSidebar() {
   const pathname = usePathname();
@@ -26,7 +26,7 @@ export function AdminSidebar() {
           </span>
         </span>
       </Link>
-      {ADMIN_NAV.map((group) => (
+      {[...ADMIN_NAV, ...ADMIN_SECONDARY_NAV].map((group) => (
         <div key={group.label}>
           <p className="px-2 pb-1 text-[9px] font-semibold uppercase tracking-[0.13em] text-white/40">
             {group.label}
@@ -37,6 +37,7 @@ export function AdminSidebar() {
                 item.href === "/admin"
                   ? pathname === "/admin"
                   : pathname.startsWith(item.href);
+              const secondary = ADMIN_SECONDARY_NAV.includes(group);
               return (
                 <Link
                   key={item.href}
@@ -45,7 +46,9 @@ export function AdminSidebar() {
                     "flex items-center gap-2.5 rounded-md px-2.5 py-2 text-[11.5px] transition-colors",
                     active
                       ? "bg-white/15 font-semibold text-white"
-                      : "text-white/70 hover:bg-white/10 hover:text-white",
+                      : secondary
+                        ? "text-white/45 hover:bg-white/10 hover:text-white"
+                        : "text-white/70 hover:bg-white/10 hover:text-white",
                   )}
                 >
                   <item.icon
